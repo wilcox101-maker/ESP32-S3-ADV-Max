@@ -99,7 +99,7 @@ kept for other projects, install a second copy in `%USERPROFILE%\.platformio-adv
 - The PM11 has no low-battery cutoff: its maker says so. The seller's picture names a protection circuit on the cell
   itself. That kind is a last-resort cutoff at a voltage low enough to wear the cell, and its level is not published,
   so do not rely on it. Recharge when one light is left, and switch off when idle.
-- The case is a layout plan, not a printable model (`hardware/diagrams/8-case-layout.png`, `hardware/diagrams/8c-top-cover.png`, `docs/case-layout.md`). It has
+- The case is a layout plan, not a printable model (`hardware/diagrams/8-case-layout.png`, `hardware/diagrams/8c-top-cover.png`, `hardware/diagrams/8d-top-cover-clean.png`, `docs/case-layout.md`). It has
   the 14-pin EXT header on the top edge in a seat for ADV Caps, centred over the LAFVIN board, two M5Stack units side by
   side on LEGO Technic pegs at the front, and the speaker grille in the back cover. Cap and unit sizes are scaled from
   M5Stack's drawings and must be measured before printing.
