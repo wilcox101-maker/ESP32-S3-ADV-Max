@@ -5,7 +5,8 @@
 - The front bay now has a 3 x 7 field of 4.8 mm holes on an 8 mm pitch, with the motion unit and the 1 to 3 Hub drawn
   to scale and pinned on with LEGO Technic pins. The Grove sockets moved to the bay's right edge to make room.
 - The 14-pin EXT header moves to the top edge, in the middle of an 84 mm seat so ADV Caps attach as on the ADV, with two
-  screw points on the back. The antenna socket and infrared window moved clear of the seat. Cap dimensions are scaled
+  screw points on the back. The seat is centred over the LAFVIN board; the antenna socket and infrared window are
+  above the bay. Cap dimensions are scaled
   from M5Stack's drawings; `docs/case-layout.md` lists what must be measured.
 - Two units now sit side by side at the top of the bay, working ends toward the top edge. The second overhangs the
   LAFVIN board's bare margin by about 5.6 mm; `docs/case-layout.md` says what that depends on.
