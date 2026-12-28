@@ -1,0 +1,10 @@
+{
+  "schema": "benchtested/1",
+  "_note": "Bench status for project cards on benchtested.dev and benchtestlab.dev, which read this file from the default branch. Update it from recorded results only.",
+  "project": "ADV Max",
+  "updated": "2026-12-28",
+  "status": "Desk build only: firmware builds, 11 of 11 unit tests pass, schematic has no rule errors. Nothing has been flashed, wired or measured yet.",
+  "next": "Meter checks, then a first flash over USB.",
+  "chip": "Bench: not started",
+  "source": "CHANGELOG.md, version 7"
+}

@@ -1,12 +1,17 @@
 # ADV Max
 
+![Overview of the ADV Max wiring](hardware/diagrams/0-overview.png)
+
 A home-built M5Stack Cardputer ADV work-alike: a LAFVIN retro game board, an ESP32-S3 N16R8 in a screw terminal
 breakout, and an M5Stack Tab5 Keyboard (or CardKB2, or CardKB v1.1). Cardputer ADV apps that use the M5Cardputer
 library can be rebuilt from source for it. Ready-made ADV `.bin` files do not run as they are; `docs/ready-made-apps.md`
 sets out what it would take.
 
 **State, 2026-12-28:** the firmware builds and its 11 unit tests pass. The schematic has no electrical rule errors and
-matches the firmware's pins. Nothing has been flashed, wired or measured yet.
+matches the firmware's pins. Nothing has been flashed, wired or measured yet. Treat every drawing as a plan to check
+with a meter, not as a tested build. Start with `docs/build-checklist.md`.
+
+Not affiliated with M5Stack or LAFVIN. Their names are used only to say what this fits.
 
 ## What is here
 | Folder | What |
@@ -16,6 +21,7 @@ matches the firmware's pins. Nothing has been flashed, wired or measured yet.
 | `hardware/schematic/` | KiCad 8 project, PDF, netlist and rules check report |
 | `hardware/diagrams/` | Wiring diagrams to scale, one per build stage, LAFVIN's ports, a case layout and a pin comparison chart (PDF, PNG, SVG) |
 | `docs/` | Parts and build checklist, the case and expansion bay, and a study of running ready-made ADV apps |
+| `hardware/reference/` | Index of every maker schematic, datasheet, drawing and photo used, with links. The files themselves are not copied here |
 | `hardware/wiring.py` | Every wire, once. The schematic and most diagram wires are drawn from it |
 | `CHANGELOG.md` | What changed, and the latest audit |
 | `lib`, `test` | Libraries, unit tests |
