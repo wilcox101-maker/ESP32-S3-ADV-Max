@@ -39,10 +39,9 @@ soldered board under it carries everything and replaces the breadboard.
   24 mm body width, the two holes are 16 mm apart and 12 mm above the unit's lower edge; the printed numbers did not
   render, so measure a real unit before printing. 16 mm is two steps of LEGO Technic's 8 mm pitch, and a Technic pin is
   4.8 mm across; those two LEGO figures are the commonly published ones, not taken from a LEGO document.
-- **Two units side by side (the owner, 2026-12-28).** Two units need 48 mm and the bay is 40.4 mm wide. So the second
-  unit overhangs the bare left margin of the LAFVIN board by about 5.6 mm and stops about 1.8 mm short of the screen
-  module, and its right-hand pin lands over that margin. Whether a pin boss fits above the board there depends on the
-  case depth, which is not set. The Cap seat is over the LAFVIN board, so a fitted Cap does not cover the units. They share
+- **Two units side by side (the owner, 2026-12-28).** Two units need 48 mm. The bay is 48.4 mm wide and its peg field
+  six holes across, so both fit inside it. The bay's last 6 mm lies over the LAFVIN board's left margin and amplifier
+  module (see Top cover). The Cap seat is over the LAFVIN board, so a fitted Cap does not cover the units. They share
   the top edge above the bay with the antenna socket and the infrared window.
 - **Speaker.** It stays where LAFVIN glued it, on the back of the board. The grille goes in the back cover over it, so
   the lead needs no extension.
@@ -86,11 +85,14 @@ Measure the real breakout and the height of everything.
 - **One frame, three times.** The display bezel, the expansion bay and the keyboard surround share one raised frame: a
   1.2 mm dark rim, a thin orange inlay line and a 1.6 mm outer chamfer.
 - **Display bezel.** It surrounds the screen module's glass, 54 x 40 mm, taken from LAFVIN's front photo.
-- **Expansion bay boundary.** It is stepped: 48.8 mm wide along the top so two 24 mm units sit inside it side by side,
-  and 40.4 mm wide below for the Grove sockets and 20 spare pegs. The step takes in the 5.6 mm where the second unit
-  lies over the LAFVIN board's bare margin. The bay and the bezel are 1.8 mm apart and line up along the top.
-- **Not settled.** Rim height, button cap travel and the peg bosses over the LAFVIN board all depend on the case
-  depth. The screen picture is a mock-up. It is a design render, not a printable model.
+- **Expansion bay boundary.** A plain rectangle 48.8 mm wide, as wide as two 24 mm units side by side. The peg holes
+  are six across (the owner, 2026-12-28: "Increased lego pin holes one row in width too."), with 24 spare holes below
+  the Grove sockets. The bay and the bezel are 1.8 mm apart and line up along the top. The case did not grow: the
+  bay's last 6 mm, and with it the sixth column of holes, lies over the LAFVIN board's left margin and its amplifier
+  module. A Technic pin needs about 8 mm of hole, so those holes only work if the cover stands that far above the
+  amplifier. The other way is a case 8 mm wider, which no drawing shows yet.
+- **Keyboard.** Only its body shows. The cover hides its pin header and clips.
+- **Not settled.** Rim height and button cap travel depend on the case depth. The screen picture is a mock-up. It is a design render, not a printable model.
 
 ## Cap seat (the owner, 2026-12-28: "Caps need to be able to connect in traditional way.")
 M5Stack's Cardputer ADV page calls the 14-pin EXT header "the Cap-Bus expansion interface for connecting Cap series

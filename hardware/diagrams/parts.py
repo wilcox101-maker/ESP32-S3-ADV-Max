@@ -338,11 +338,15 @@ class Tab5Keyboard:
     def pin(self, column):
         return self.x + 20.7 + column * PITCH, self.y + 1.8
 
-    def draw(self):
-        s = rect(0, 0, 2, 12, "#26292e", 0.5) + rect(126, 0, 2, 12, "#26292e", 0.5)
-        for c in range(5):
-            s += rect(20.7 + c * PITCH - 0.32, 1.6, 0.64, 7, "#d9b55b", 0.1)
-        s += rect(19.2, 6.6, 13.4, 2, "#17191c", 0.2) + rect(0, 7.6, 128, 51.8, "url(#shell)", 4, 'stroke="#a4a8ad" stroke-width=".25"')
+    def draw(self, body_only=False):
+        """body_only leaves out the clips and the pin header, which a closed case hides."""
+        s = ""
+        if not body_only:
+            s = rect(0, 0, 2, 12, "#26292e", 0.5) + rect(126, 0, 2, 12, "#26292e", 0.5)
+            for c in range(5):
+                s += rect(20.7 + c * PITCH - 0.32, 1.6, 0.64, 7, "#d9b55b", 0.1)
+            s += rect(19.2, 6.6, 13.4, 2, "#17191c", 0.2)
+        s += rect(0, 7.6, 128, 51.8, "url(#shell)", 4, 'stroke="#a4a8ad" stroke-width=".25"')
         for r, keys in enumerate(TAB5_KEYS):
             y = 13.4 + r * 8.95
             s += rect(4.3, y - 3.6, 119.4, 3, "#fbfbfa", 0.3)
