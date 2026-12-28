@@ -459,15 +459,15 @@ def case_page():
     f = shell + group(lafvin_front(screen=rect(15.2, 3.2, 48.96, 36.72, "#0b1016") + text(39.7, 22.6, "2.4 in screen", 3, "#ff9d1c", "middle", 600)), 44.4, 1)
     f += Tab5Keyboard(1, 78).draw()
     # expansion bay, in the space left of the screen
-    f += rect(2, 2, 40.4, 73, "#eceff2", 2, 'stroke="#9aa0a7" stroke-width=".3"')
+    f += rect(2, 2, 48.4, 73, "#eceff2", 2, 'stroke="#9aa0a7" stroke-width=".3" fill-opacity=".9"')
     f += rect(44.7, -12.6, 84, 9.6, "none", 1.5, 'stroke="#c2571a" stroke-width=".5" stroke-dasharray="2 1.2"') + text(44.7 + 45, -6.4, "ADV Cap seat, 84 mm wide", 2.4, "#c2571a", "middle", 700) + rect(77.4, -2.7, 18.6, 2.9, "#ff9d1c", 0.4) + mark(11, 44.7 + 6, -7.8)
     for i, (name, colour) in enumerate((("G1 G2", "#17191c"), ("I2C", "#c62f2f"), ("I2C", "#c62f2f"))):  # Grove sockets, in a row under the units
-        gx0 = 4.4 + i * 12.8
+        gx0 = 6.4 + i * 14.4
         f += rect(gx0, 30.6, 10.4, 6, "#f4f4f1", 0.5, f'stroke="{colour}" stroke-width=".7"') + "".join(rect(gx0 + 1.6 + p * 2, 32.2, 0.9, 2.8, "#8c949e") for p in range(4)) + text(gx0 + 5.2, 39.8, name, 1.9, "#1d232b", "middle", 700)
     # peg field: 4.8 mm holes on LEGO Technic's 8 mm pitch. M5Stack units have two such holes 16 mm apart.
     for c in range(6):
         for r in range(8):
-            if (c < 5 and r not in (2, 3)) or r == 0:
+            if r not in (2, 3):
                 f += circle(6 + c * 8, 15 + r * 8, 2.4, "#cfd4d9", 'stroke="#8c949e" stroke-width=".25"')
 
     def unit(y, h, label, ports_top):
@@ -483,8 +483,7 @@ def case_page():
 
     f += group(unit(3, 24, "Motion unit", 0), -2.4, 0) + group(unit(3, 24, "Second unit", 0), 21.6, 0) + group(unit(43, 32, "", 3), -2.4, 0) + text(14, 60.2, "1 to 3 Hub", 1.9, "#1d232b", "middle", 700)
     f += "".join(f'<path d="M{x} 2.2 v-3.4 m-1.6 1.8 l1.6 -1.8 l1.6 1.8" fill="none" stroke="#c2571a" stroke-width=".6"/>' for x in (14, 38))
-    f += text(34, 50, "Spare", 1.9, "#4a525c", "middle", 600) + text(34, 53, "pegs", 1.9, "#4a525c", "middle", 600)
-    f += mark(9, 34, 61)
+    f += mark(9, 26, 78.5)
     f += rect(W0 - 0.2, 46, 2.9, 14, "#ff9d1c", 0.4) + mark(7, W0 + 6.5, 53) + mark(8, 44.4 + 60, 64.3)
     # back, cover off: left and right are swapped
     lv = LafvinRear(1, 1)
@@ -509,7 +508,7 @@ def case_page():
     s = f'<g transform="translate({ax} {top}) scale({K})">{f}</g><g transform="translate({bx} {top}) scale({K})">{b}</g>'
     s += text(ax, 24.4, "From the front", 2.8, weight=700) + text(bx, 24.4, "From the back, cover off", 2.8, weight=700)
     left = ["1  The ESP32-S3's two USB-C sockets, for flashing. A cover is fine.", "2  Battery slide switch", "3  Charging USB-C, lower edge", "4  3.5 mm headphone jack, lower edge", "10  Speaker grille, in the back cover over LAFVIN's speaker", "11  EXT header, top edge, centred over the LAFVIN board"]
-    mid = ["5  Antenna socket, top edge", "6  Infrared window, top edge", "7  microSD card, on the right as you hold it", "8  RESET and GO buttons, front", "9  Expansion bay: two units side by side, Grove ports, pegs", ""]
+    mid = ["5  Antenna socket, top edge", "6  Infrared window, top edge", "7  microSD card, on the right as you hold it", "8  RESET and GO buttons, front", "9  Expansion bay: two units side by side, Grove ports, peg holes", ""]
     for i, (p, q) in enumerate(zip(left, mid)):
         s += text(14, 169.4 + i * 4.1, p, 2.6, weight=600) + text(110, 169.4 + i * 4.1, q, 2.6, weight=600)
     for i, words in enumerate(("Inside 130 x 138 mm, about 135 x 143 mm outside. Depth: not set yet.", "The back cover needs a microphone pinhole.", "The printed antenna ends up boxed in. Espressif asks for 15 mm", "clear around one, so plan on the external antenna.", "A Cap sits over the LAFVIN board, clear of the bay.")):
@@ -556,27 +555,27 @@ def cover_page():
         f += rect(61.6 + i * 11.6, 13.6, 10, 10, GLOW if on else "#1b2a40", 1.6) + text(66.6 + i * 11.6, 27.6, name, 1.8, "#e9ecef" if on else "#9fb3c8", "middle", 600)
     f += text(61.4, 37.6, "320 x 240, ADV apps use 240 x 135", 1.8, "#6f8299")
     # expansion bay: stepped so that two 24 mm units fit side by side along the top
-    f += frame([(1.6, 2.4), (50.4, 2.4), (50.4, 28.2), (42, 28.2), (42, 74.6), (1.6, 74.6)], FLOOR)
+    f += frame(box(1.6, 2.4, 48.8, 72.2), FLOOR)
     f += unit(2, 3.2, "Motion unit") + unit(26, 3.2, "Second unit")
     for i, (name, colour) in enumerate((("G1 G2", "#e9ecef"), ("I2C", "#e0584f"), ("I2C", "#e0584f"))):
-        gx0 = 4.4 + i * 12.6
+        gx0 = 6.4 + i * 14.4
         f += rect(gx0, 31.4, 10.4, 6, "#f4f4f1", 0.5, f'stroke="{colour}" stroke-width=".7"') + "".join(rect(gx0 + 1.6 + q * 2, 33, 0.9, 2.8, "#8c949e") for q in range(4)) + text(gx0 + 5.2, 41, name, 1.9, "#d5dae0", "middle", 700)
-    f += "".join(circle(5.8 + c * 8, 47.6 + r * 8, 2.4, "#0c0e10", 'stroke="#59616b" stroke-width=".3"') for c in range(5) for r in range(4))
+    f += "".join(circle(5.8 + c * 8, 47.6 + r * 8, 2.4, "#0c0e10", 'stroke="#59616b" stroke-width=".3"') for c in range(6) for r in range(4))
     # below the screen: name plate and the two buttons
-    f += text(56, 56.4, "ADV MAX", 5.2, "#e9ecef", weight=700, extra='letter-spacing=".6"') + text(56.2, 61, "ESP32-S3 N16R8", 2, "#9aa0a7", weight=600) + rect(56.2, 63.2, 18, 0.5, GLOW)
+    f += text(56, 54.6, "ADV MAX", 5.2, "#e9ecef", weight=700, extra='letter-spacing=".6"') + text(56.2, 58.8, "ESP32-S3 N16R8", 2, "#9aa0a7", weight=600) + rect(56.2, 60.8, 18, 0.5, GLOW)
     for bx, name, colour in ((84, "RESET", "#59616b"), (94.2, "GO", GLOW)):
         f += circle(bx, 64.3, 3.4, DARK, f'stroke="{EDGE}" stroke-width=".4"') + circle(bx, 64.3, 2.5, colour) + text(bx, 71.2, name, 1.9, "#d5dae0", "middle", 700)
     f += rect(W0 + 1.1, 46, 1.4, 14, "#0a0b0d", 0.4, 'stroke="#59616b" stroke-width=".25"')
     # keyboard surround, then the keyboard itself
-    f += frame(box(1.6, 78.6, 126.8, 57.8)) + Tab5Keyboard(1, 78).draw()
-    f += mark(12, 118.5, 22) + mark(9, 46.2, 51) + mark(8, 104, 64.3) + mark(13, W0 + 8, 108) + mark(7, W0 + 8, 53) + mark(11, 44.7 + 78, -7.8) + mark(5, sma - 7, -7) + mark(6, 13, -8.5)
+    f += rect(-0.1, 84.5, 130.2, 53.9, EDGE, 5.1) + rect(0.2, 84.8, 129.6, 53.3, DARK, 4.8) + rect(0.6, 85.2, 128.8, 52.5, "none", 4.4, f'stroke="{GLOW}" stroke-width=".3"') + Tab5Keyboard(1, 78).draw(body_only=True)
+    f += mark(12, 118.5, 22) + mark(9, 26, 78.6) + mark(8, 104, 64.3) + mark(13, W0 + 8, 108) + mark(7, W0 + 8, 53) + mark(11, 44.7 + 78, -7.8) + mark(5, sma - 7, -7) + mark(6, 13, -8.5)
     s = f'<g transform="translate({ax} {top}) scale({K})">{f}</g>'
-    lines = ["# What you see", "12  Display bezel around the 2.4 in screen. The glass is 54 x 40 mm.", "9  Expansion bay, framed like the bezel. It is stepped: 48.8 mm wide", "    along the top for two units side by side, 40.4 mm wide below.",
-             "    Two M5Stack units on LEGO Technic pegs, working ends toward", "    the top edge. Under them: Grove G1 G2, two Grove I2C ports,", "    and 20 spare pegs for a hub or more units.",
-             "8  RESET and GO, on LAFVIN's MENU and OPTION switches", "13  Keyboard for Tab5, in a surround with the same frame", "7  microSD slot, right edge", "11  EXT header and Cap seat on the top edge, over the LAFVIN board",
+    lines = ["# What you see", "12  Display bezel around the 2.4 in screen. The glass is 54 x 40 mm.", "9  Expansion bay, framed like the bezel: 48.8 mm wide, as wide as", "    two units side by side.",
+             "    Two M5Stack units on LEGO Technic pegs, working ends toward", "    the top edge. Under them: Grove G1 G2, two Grove I2C ports,", "    and 24 spare peg holes, six across, for a hub or more units.",
+             "8  RESET and GO, on LAFVIN's MENU and OPTION switches", "13  Keyboard for Tab5. The cover hides its pins and clips.", "7  microSD slot, right edge", "11  EXT header and Cap seat on the top edge, over the LAFVIN board",
              "5  Antenna socket, top edge", "6  Infrared window, top edge", "", "# One frame, three times",
              "The bezel, the bay and the keyboard surround share one raised frame:", "a 1.2 mm dark rim, a thin orange inlay line and a 1.6 mm outer chamfer.", "The bay and the bezel are 1.8 mm apart and line up along the top.", "",
-             "# Not settled", "Rim height, button cap travel and the peg bosses over the LAFVIN", "board's margin all depend on the case depth, which is not set.", "The screen picture is a mock-up. The firmware has not run on hardware.",
+             "# Not settled", "The sixth column of peg holes lies over the LAFVIN board and its", "amplifier. Those holes, the rim height and the button caps all", "depend on the case depth, which is not set.", "The screen picture is a mock-up. The firmware has not run on hardware.",
              "Speaker grille, charging socket, jack and switch are on the back", "and the lower edge: see the case layout page."]
     for i, words in enumerate(lines):
         s += text(170, 34 + i * 4.9, words[2:] if words.startswith("# ") else words, 2.75, "#1d232b", weight=700 if words.startswith("# ") else 400)
