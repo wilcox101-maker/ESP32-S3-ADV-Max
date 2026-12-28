@@ -459,17 +459,16 @@ def case_page():
     f = shell + group(lafvin_front(screen=rect(15.2, 3.2, 48.96, 36.72, "#0b1016") + text(39.7, 22.6, "2.4 in screen", 3, "#ff9d1c", "middle", 600)), 44.4, 1)
     f += Tab5Keyboard(1, 78).draw()
     # expansion bay, in the space left of the screen
-    f += rect(2, 2, 40.4, 73, "#eceff2", 2, 'stroke="#9aa0a7" stroke-width=".3"') + text(22.2, 6.2, "EXPANSION BAY", 2.2, "#4a525c", "middle", 700)
-    f += text(22.2, 11.6, "EXT header: on the top edge", 2, "#4a525c", "middle", 600)
+    f += rect(2, 2, 40.4, 73, "#eceff2", 2, 'stroke="#9aa0a7" stroke-width=".3"')
     f += rect(0, -12.6, 84, 9.6, "none", 1.5, 'stroke="#c2571a" stroke-width=".5" stroke-dasharray="2 1.2"') + text(0 + 45, -6.4, "ADV Cap seat, 84 mm wide", 2.4, "#c2571a", "middle", 700) + rect(32.7, -2.7, 18.6, 2.9, "#ff9d1c", 0.4) + mark(11, 0 + 6, -7.8)
-    for i, (name, colour) in enumerate((("G1 G2", "#17191c"), ("I2C", "#c62f2f"), ("I2C", "#c62f2f"))):  # Grove sockets, down the bay's right edge
-        gy0 = 17 + i * 13.4
-        f += rect(34.6, gy0, 6, 10.4, "#f4f4f1", 0.5, f'stroke="{colour}" stroke-width=".7"') + "".join(rect(36.2, gy0 + 1.6 + p * 2, 2.8, 0.9, "#8c949e") for p in range(4))
-        f += text(0, 0, name, 1.9, "#1d232b", "middle", 700, f'transform="translate(33.4 {gy0 + 5.2}) rotate(-90)"')
+    for i, (name, colour) in enumerate((("G1 G2", "#17191c"), ("I2C", "#c62f2f"), ("I2C", "#c62f2f"))):  # Grove sockets, in a row under the units
+        gx0 = 4.4 + i * 12.8
+        f += rect(gx0, 30.6, 10.4, 6, "#f4f4f1", 0.5, f'stroke="{colour}" stroke-width=".7"') + "".join(rect(gx0 + 1.6 + p * 2, 32.2, 0.9, 2.8, "#8c949e") for p in range(4)) + text(gx0 + 5.2, 39.8, name, 1.9, "#1d232b", "middle", 700)
     # peg field: 4.8 mm holes on LEGO Technic's 8 mm pitch. M5Stack units have two such holes 16 mm apart.
-    for c in range(3):
-        for r in range(7):
-            f += circle(8.4 + c * 8, 21 + r * 8, 2.4, "#cfd4d9", 'stroke="#8c949e" stroke-width=".25"')
+    for c in range(6):
+        for r in range(8):
+            if (c < 5 and r not in (2, 3)) or r == 0:
+                f += circle(6 + c * 8, 15 + r * 8, 2.4, "#cfd4d9", 'stroke="#8c949e" stroke-width=".25"')
 
     def unit(y, h, label, ports_top):
         """An M5Stack unit to scale: 24 mm wide, two LEGO holes 16 mm apart and 12 mm above its lower edge, a screw hole between."""
@@ -482,8 +481,10 @@ def case_page():
             u += rect(6 + p * 7.3, y + 3.4, 6.2, 9.6, "#f4f4f1", 0.4, 'stroke="#59616b" stroke-width=".3"') + "".join(rect(7.6 + p * 7.3, y + 4.8 + q * 1.9, 3, 0.8, "#8c949e") for q in range(4))
         return u + text(16.4, y + (5.4 if not ports_top else h - 14.6) + (0 if not ports_top else 0), label, 1.9, "#1d232b", "middle", 700)
 
-    f += unit(17, 24, "Motion unit", 0) + unit(41, 32, "", 3) + text(16.4, 58.2, "1 to 3 Hub", 1.9, "#1d232b", "middle", 700)
-    f += mark(9, 46.6, 12)
+    f += group(unit(3, 24, "Motion unit", 0), -2.4, 0) + group(unit(3, 24, "Second unit", 0), 21.6, 0) + group(unit(43, 32, "", 3), -2.4, 0) + text(14, 60.2, "1 to 3 Hub", 1.9, "#1d232b", "middle", 700)
+    f += "".join(f'<path d="M{x} 2.2 v-3.4 m-1.6 1.8 l1.6 -1.8 l1.6 1.8" fill="none" stroke="#c2571a" stroke-width=".6"/>' for x in (14, 38))
+    f += text(34, 50, "Spare", 1.9, "#4a525c", "middle", 600) + text(34, 53, "pegs", 1.9, "#4a525c", "middle", 600)
+    f += mark(9, 34, 61)
     f += rect(W0 - 0.2, 46, 2.9, 14, "#ff9d1c", 0.4) + mark(7, W0 + 6.5, 53) + mark(8, 44.4 + 60, 64.3)
     # back, cover off: left and right are swapped
     lv = LafvinRear(1, 1)
@@ -508,7 +509,7 @@ def case_page():
     s = f'<g transform="translate({ax} {top}) scale({K})">{f}</g><g transform="translate({bx} {top}) scale({K})">{b}</g>'
     s += text(ax, 24.4, "From the front", 2.8, weight=700) + text(bx, 24.4, "From the back, cover off", 2.8, weight=700)
     left = ["1  The ESP32-S3's two USB-C sockets, for flashing. A cover is fine.", "2  Battery slide switch", "3  Charging USB-C, lower edge", "4  3.5 mm headphone jack, lower edge", "10  Speaker grille, in the back cover over LAFVIN's speaker", "11  EXT header, top edge, in a seat for ADV Caps"]
-    mid = ["5  Antenna socket, top edge", "6  Infrared window, top edge", "7  microSD card, on the right as you hold it", "8  RESET and GO buttons, front", "9  Expansion bay: Grove ports and LEGO Technic pegs", ""]
+    mid = ["5  Antenna socket, top edge", "6  Infrared window, top edge", "7  microSD card, on the right as you hold it", "8  RESET and GO buttons, front", "9  Expansion bay: two units side by side, Grove ports, pegs", ""]
     for i, (p, q) in enumerate(zip(left, mid)):
         s += text(14, 169.4 + i * 4.1, p, 2.6, weight=600) + text(110, 169.4 + i * 4.1, q, 2.6, weight=600)
     for i, words in enumerate(("Inside 130 x 138 mm, about 135 x 143 mm outside. Depth: not set yet.", "The back cover needs a microphone pinhole.", "The printed antenna ends up boxed in. Espressif asks for 15 mm", "clear around one, so plan on the external antenna.", "The bay board sits under the bay and carries its sockets.")):
