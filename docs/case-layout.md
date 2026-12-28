@@ -32,13 +32,18 @@ soldered board under it carries everything and replaces the breadboard.
 | EXT header, 2 x 7, 2.54 mm, ADV pin order, on the top edge | 1 RESET: terminal 3. 3 INT: 4. 5 BUSY: 6. 7 SCK: 40. 9 MOSI: 14. 11 MISO: 39. 13 CS: 5. 2 5VIN: left empty for now. 4 GND. 6 5VOUT: 5V. 8 SDA: 8. 10 SCL: 9. 12 TX: 13. 14 RX: 15 |
 | Grove port, G1 and G2 | Black GND, red 5V, yellow G2 (terminal 2), white G1 (terminal 1) |
 | Two Grove I2C ports | Black GND, red 5V, yellow SDA (8), white SCL (9). The 1 to 3 hub can do this job |
-| Peg field: 3 x 7 holes, 4.8 mm, on an 8 mm pitch | M5Stack units pinned on with LEGO Technic pins. Room for the motion unit (24 x 24 mm) above the 1 to 3 Hub (24 x 32 mm) |
+| Peg field: 4.8 mm holes on an 8 mm pitch | M5Stack units pinned on with LEGO Technic pins. Two 24 mm units sit side by side at the top, working ends toward the top edge, Grove sockets toward the bay. The 1 to 3 Hub and spare pegs are below |
 
 - **Peg field, sources.** M5Stack's Unit Hub page lists "LEGO-compatible mounting holes". Its dimension drawings for the
   Hub and the DoF9 unit show two round holes and a screw hole between them. Scaled from those drawings against the
   24 mm body width, the two holes are 16 mm apart and 12 mm above the unit's lower edge; the printed numbers did not
   render, so measure a real unit before printing. 16 mm is two steps of LEGO Technic's 8 mm pitch, and a Technic pin is
   4.8 mm across; those two LEGO figures are the commonly published ones, not taken from a LEGO document.
+- **Two units side by side (the owner, 2026-12-28).** Two units need 48 mm and the bay is 40.4 mm wide. So the second
+  unit overhangs the bare left margin of the LAFVIN board by about 5.6 mm and stops about 1.8 mm short of the screen
+  module, and its right-hand pin lands over that margin. Whether a pin boss fits above the board there depends on the
+  case depth, which is not set. A fitted Cap lies along the top edge above both units, so a unit that must see out
+  of the top, such as a distance sensor, is blocked while a Cap is on.
 - **Speaker.** It stays where LAFVIN glued it, on the back of the board. The grille goes in the back cover over it, so
   the lead needs no extension.
 - Drawn pin by pin in `hardware/diagrams/8b-expansion-bay.png` and on schematic page 6.

@@ -7,6 +7,8 @@
 - The 14-pin EXT header moves to the top edge, in the middle of an 84 mm seat so ADV Caps attach as on the ADV, with two
   screw points on the back. The antenna socket and infrared window moved clear of the seat. Cap dimensions are scaled
   from M5Stack's drawings; `docs/case-layout.md` lists what must be measured.
+- Two units now sit side by side at the top of the bay, working ends toward the top edge. The second overhangs the
+  LAFVIN board's bare margin by about 5.6 mm; `docs/case-layout.md` says what that depends on.
 - Hole spacing (16 mm) is scaled from M5Stack's dimension drawings, not read from a printed number. Measure a unit first.
 - Parts list: Atomic Audio-3.5 Base required; Atomic Voice Base and 1 to 3 Hub optional.
 - Checks: KiCad rules 0 violations; wiring check agrees; 10 diagrams. Firmware unchanged since version 5.
