@@ -37,8 +37,10 @@ That is the processor, screen, sound and storage of the ADV Max in one box, with
 | Seeed Grove Infrared Emitter | Infrared | not priced |
 | NULLLAB PM11 battery board, 1200 mAh | Battery, charger, switch | $9.99 (the owner's listing, 2026-12-28) |
 | Diode, two resistors, a capacitor, perfboard, sockets, antenna | Battery feed, expansion bay, antenna | not priced |
+| Optional: [M5Stack Atomic Voice Base](https://shop.m5stack.com/products/atomic-echo-base-with-microphone-and-speaker) | Takes the Audio 3.5 Base's place on the same wires. Same sound chip, but no headphone jack | $5.95 |
+| Optional: [M5Stack 1 to 3 Hub](https://shop.m5stack.com/products/mini-hub-module) | Splits one Grove port into three | $3.50 |
 
-The four priced add-ons come to $36.99, so the kit plus keyboard, audio, motion and battery is about $70. `docs/build-checklist.md`
+The four priced required add-ons come to $36.99, so the kit plus keyboard, audio, motion and battery is about $70. `docs/build-checklist.md`
 has the full parts list.
 
 ## What is here
