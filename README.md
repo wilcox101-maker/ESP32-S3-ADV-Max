@@ -82,4 +82,9 @@ BMI270 module: representative. PM11 battery board: the maker's dimension drawing
   [pioarduino](https://github.com/pioarduino/platform-espressif32).
 - Schematic symbols for the standard parts: KiCad library, CC-BY-SA 4.0 with KiCad's design exception.
 - LAFVIN pin map: [LAFVIN-Retro-Game-Kit](https://github.com/lafvintech/LAFVIN-Retro-Game-Kit), read only, no code copied.
-- No licence has been chosen yet for the ADV Max's own code and drawings.
+
+## Licence
+The ADV Max's own code, schematic, drawings and documents are under the MIT licence: see `LICENSE`. That covers only
+this project's own work. The libraries in `lib/M5Cardputer` and the example in `examples/upstream_keyboard` keep their
+own licences, kept beside them. The maker documents listed in `hardware/reference/` are not part of this repository
+and stay their makers' property.
