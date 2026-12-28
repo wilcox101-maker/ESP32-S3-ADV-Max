@@ -13,6 +13,34 @@ with a meter, not as a tested build. Start with `docs/build-checklist.md`.
 
 Not affiliated with M5Stack or LAFVIN. Their names are used only to say what this fits.
 
+## What it costs to start: about $33
+The whole starting point is one kit: the [LAFVIN Retro Game Console Kit](https://www.amazon.com/dp/B0GXFQGJFJ), listed at
+$32.99 on 2026-12-28. Prices move, so check the listing. Per [LAFVIN's own component list](https://lafvin-retro-game-kit.readthedocs.io/en/latest/component_list.html)
+the kit holds:
+
+- the ESP32-S3 N16R8 board (16 MB flash, 8 MB PSRAM)
+- the game board with its sockets, a 2.4 inch 320 x 240 screen, an amplifier module and an 8 ohm speaker
+- a TFCard module, a memory card and a card reader
+- two 830-point breadboards, jumper wires, buttons and caps, a USB-C cable, screws, standoffs and a screwdriver
+
+That is the processor, screen, sound and storage of the ADV Max in one box, with no soldering to begin.
+
+**What the full ADV Max adds.** The $33 is the entry point, not the finished build. Prices are M5Stack's shop prices on
+2026-12-28, before shipping; parts with no price here were not priced from a source.
+
+| Part | Job | Price |
+|---|---|---|
+| [M5Stack Keyboard for Tab5](https://shop.m5stack.com/products/keyboard-for-tab5) | Keyboard | $11.00 |
+| [M5Stack Atomic Audio 3.5 Base](https://shop.m5stack.com/products/atomic-audio-3-5-base) | Microphone, sound chip, headphone jack | $7.50 |
+| [M5Stack 9-DoF IMU Unit](https://shop.m5stack.com/products/9-dof-imu-unit-bmi270-bmm350) | Motion sensor | $8.50 |
+| ESP32-S3 screw terminal breakout | Holds the ESP32-S3 so each wire has a terminal | not priced |
+| Seeed Grove Infrared Emitter | Infrared | not priced |
+| NULLLAB PM11 battery board | Battery, charger, switch | not priced |
+| Diode, two resistors, a capacitor, perfboard, sockets, antenna | Battery feed, expansion bay, antenna | not priced |
+
+The three priced add-ons come to $27.00, so the kit plus keyboard, audio and motion is about $60. `docs/build-checklist.md`
+has the full parts list.
+
 ## What is here
 | Folder | What |
 |---|---|
