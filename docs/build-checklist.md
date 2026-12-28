@@ -13,10 +13,10 @@ names the drawing to follow in `hardware/diagrams/`.
 | M5Stack Tab5 Keyboard | Keyboard | Ordered |
 | M5Stack CardKB2 | Spare keyboard | Ordered |
 | M5Stack Unit DoF9 (BMI270 and BMM350) | Motion | Ordered |
-| M5Stack 1 to 3 Hub | Spare Grove splitter | Ordered |
+| M5Stack 1 to 3 Hub | Optional: splits one Grove port into three | Ordered |
 | M5Stack I2C Hub 1 to 6 (PCA9548A) | Not used for ADV parts: software cannot see through it | Ordered |
-| M5Stack Atomic Voice Base | Spare: same sound chip, no headphone jack | Ordered |
-| M5Stack Atomic Audio-3.5 Base | Sound chip, microphone, headphone jack | Confirmed for the build. Not seen on the order list |
+| M5Stack Atomic Audio-3.5 Base | Required: sound chip, microphone, headphone jack | Confirmed for the build. Not seen on the order list |
+| M5Stack Atomic Voice Base | Optional: takes the Audio-3.5 Base's place on the same wires. Same sound chip, no headphone jack | Ordered |
 | 1N5817 diode, two 100 k resistors, 100 nF capacitor | Battery feed and level | To find or buy |
 | Perfboard about 40 x 70 mm, 2 x 7 socket 2.54 mm, three Grove (HY2.0-4P) sockets | Bay board | To find or buy |
 | Jumper wires: about 20 male to male, 5 female to male; hook-up wire | Wiring | To find or buy |
