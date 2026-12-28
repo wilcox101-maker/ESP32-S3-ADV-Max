@@ -1,0 +1,501 @@
+(kicad_sch (version 20231120) (generator "eeschema") (generator_version "8.0") (uuid "e02a11cb-1009-51e1-abbd-685f7dbeb5c5") (paper "A4")
+(title_block (title "LAFVIN board: what sits behind the rear sockets") (date "2026-12-28") (rev "1") (company "ADV Max") (comment 1 "Desk design: checked against datasheets and source code, not yet on hardware"))
+(lib_symbols (symbol "advmax:MAX98357A_module" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
+(property "Value" "MAX98357A_module" (at 0 -21.82 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "MAX98357A_module_0_1" (rectangle (start -15.24 0) (end 15.24 -20.32) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "MAX98357A_module_1_1"
+(pin power_in line (at -20.32 -2.54 0) (length 5.08) (name "VCC" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -5.08 0) (length 5.08) (name "SD" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+(pin input line (at -20.32 -7.62 0) (length 5.08) (name "DIN" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -10.16 0) (length 5.08) (name "GAIN" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+(pin input line (at -20.32 -12.70 0) (length 5.08) (name "BCLK" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+(pin input line (at -20.32 -15.24 0) (length 5.08) (name "LRC" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at -20.32 -17.78 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
+(pin output line (at 20.32 -2.54 180) (length 5.08) (name "SPK+" (effects (font (size 1.27 1.27)))) (number "SPK+" (effects (font (size 1.27 1.27)))))
+(pin output line (at 20.32 -5.08 180) (length 5.08) (name "SPK-" (effects (font (size 1.27 1.27)))) (number "SPK-" (effects (font (size 1.27 1.27)))))))
+(symbol "advmax:SW_Push"
+		(pin_numbers hide)
+		(pin_names
+			(offset 1.016) hide)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "SW"
+			(at 1.27 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 -1.524 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "switch normally-open pushbutton push-button"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "SW_Push_0_1"
+			(circle
+				(center -2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy -2.54 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+(symbol "advmax:Socket_TFCard_1x8" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
+(property "Value" "Socket_TFCard_1x8" (at 0 -24.36 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "Socket_TFCard_1x8_0_1" (rectangle (start -15.24 0) (end 15.24 -22.86) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "Socket_TFCard_1x8_1_1"
+(pin passive line (at -20.32 -2.54 0) (length 5.08) (name "VCC" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -5.08 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -7.62 0) (length 5.08) (name "DO2" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -10.16 0) (length 5.08) (name "CS" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -12.70 0) (length 5.08) (name "CLK" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -15.24 0) (length 5.08) (name "MOSI" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -17.78 0) (length 5.08) (name "MISO" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -20.32 0) (length 5.08) (name "DO1" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))))
+(symbol "advmax:Socket_amplifier_1x7" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
+(property "Value" "Socket_amplifier_1x7" (at 0 -21.82 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "Socket_amplifier_1x7_0_1" (rectangle (start -15.24 0) (end 15.24 -20.32) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "Socket_amplifier_1x7_1_1"
+(pin passive line (at -20.32 -2.54 0) (length 5.08) (name "VCC" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -5.08 0) (length 5.08) (name "SD" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -7.62 0) (length 5.08) (name "DIN" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -10.16 0) (length 5.08) (name "GAIN" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -12.70 0) (length 5.08) (name "BCLK" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -15.24 0) (length 5.08) (name "LRC" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -17.78 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))))
+(symbol "advmax:Socket_screen_1x8" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
+(property "Value" "Socket_screen_1x8" (at 0 -24.36 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "Socket_screen_1x8_0_1" (rectangle (start -15.24 0) (end 15.24 -22.86) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "Socket_screen_1x8_1_1"
+(pin passive line (at -20.32 -2.54 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -5.08 0) (length 5.08) (name "VCC" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -7.62 0) (length 5.08) (name "DC" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -10.16 0) (length 5.08) (name "CS" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -12.70 0) (length 5.08) (name "CLK" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -15.24 0) (length 5.08) (name "SDA" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -17.78 0) (length 5.08) (name "RES" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -20.32 0) (length 5.08) (name "BLK" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))))
+(symbol "advmax:Speaker"
+		(pin_names
+			(offset 0) hide)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "LS"
+			(at 1.27 5.715 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Speaker"
+			(at 1.27 3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at -0.254 -1.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Speaker"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "speaker sound"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Speaker_0_0"
+			(rectangle
+				(start -2.54 1.27)
+				(end 1.016 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.016 1.27) (xy 3.556 3.81) (xy 3.556 -6.35) (xy 1.016 -3.81)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Speaker_1_1"
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 -2.54 0)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+(symbol "advmax:Speaker_plug_1x2" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
+(property "Value" "Speaker_plug_1x2" (at 0 -9.120000000000001 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "Speaker_plug_1x2_0_1" (rectangle (start -15.24 0) (end 15.24 -7.62) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "Speaker_plug_1x2_1_1"
+(pin passive line (at -20.32 -2.54 0) (length 5.08) (name "+/red" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -5.08 0) (length 5.08) (name "-/black" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))))
+(symbol "advmax:TFT_2.4in_ST7789_320x240" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
+(property "Value" "TFT_2.4in_ST7789_320x240" (at 0 -24.36 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "TFT_2.4in_ST7789_320x240_0_1" (rectangle (start -15.24 0) (end 15.24 -22.86) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "TFT_2.4in_ST7789_320x240_1_1"
+(pin power_in line (at -20.32 -2.54 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at -20.32 -5.08 0) (length 5.08) (name "VCC" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+(pin input line (at -20.32 -7.62 0) (length 5.08) (name "DC" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+(pin input line (at -20.32 -10.16 0) (length 5.08) (name "CS" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+(pin input line (at -20.32 -12.70 0) (length 5.08) (name "CLK" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+(pin input line (at -20.32 -15.24 0) (length 5.08) (name "SDA" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+(pin input line (at -20.32 -17.78 0) (length 5.08) (name "RES" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
+(pin input line (at -20.32 -20.32 0) (length 5.08) (name "BLK" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))))
+(symbol "advmax:microSD_module" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
+(property "Value" "microSD_module" (at 0 -24.36 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "microSD_module_0_1" (rectangle (start -15.24 0) (end 15.24 -22.86) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "microSD_module_1_1"
+(pin power_in line (at -20.32 -2.54 0) (length 5.08) (name "VCC" (effects (font (size 1.27 1.27)))) (number "VCC" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at -20.32 -5.08 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "GND" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -7.62 0) (length 5.08) (name "DO2" (effects (font (size 1.27 1.27)))) (number "DO2" (effects (font (size 1.27 1.27)))))
+(pin input line (at -20.32 -10.16 0) (length 5.08) (name "CS" (effects (font (size 1.27 1.27)))) (number "CS" (effects (font (size 1.27 1.27)))))
+(pin input line (at -20.32 -12.70 0) (length 5.08) (name "CLK" (effects (font (size 1.27 1.27)))) (number "CLK" (effects (font (size 1.27 1.27)))))
+(pin input line (at -20.32 -15.24 0) (length 5.08) (name "MOSI" (effects (font (size 1.27 1.27)))) (number "MOSI" (effects (font (size 1.27 1.27)))))
+(pin tri_state line (at -20.32 -17.78 0) (length 5.08) (name "MISO" (effects (font (size 1.27 1.27)))) (number "MISO" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -20.32 -20.32 0) (length 5.08) (name "DO1" (effects (font (size 1.27 1.27)))) (number "DO1" (effects (font (size 1.27 1.27))))))))
+(rectangle (start 12 12) (end 285 70) (stroke (width 0.2) (type dash)) (fill (type none)) (uuid "e942c1b7-68a3-5a81-902e-070310077fd4"))
+(text "Plug-in modules (nothing here is changed)" (exclude_from_sim no) (at 14 14 0) (effects (font (size 2 2) (bold yes)) (justify left top)) (uuid "65b9602e-230e-5cec-a7cb-365b87bc3926"))
+(symbol (lib_id "advmax:TFT_2.4in_ST7789_320x240") (at 58.42 25.40 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7590474a-2082-5dee-8f06-ff937c012aaa")
+(property "Reference" "DS1" (at 58.42 22.00 0) (effects (font (size 1.27 1.27))))(property "Value" "2.4 in TFT, ST7789, in J7" (at 58.42 50.26 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 58.42 25.4 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 58.42 25.4 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "da36cbaf-8afb-5b45-9a05-6ecd086d5439"))(pin "2" (uuid "e729eb2d-d2b8-5f52-ace1-0dc3314015a8"))(pin "3" (uuid "a2151ca7-1878-54e1-81a0-75faa170a891"))(pin "4" (uuid "9ec27b66-2336-5f25-8479-1a89a03e0237"))(pin "5" (uuid "7ea03387-6955-5b85-9cae-e006a5bffdbb"))(pin "6" (uuid "40155f4b-65a2-5e3b-ab8d-4e528d4d4c5c"))(pin "7" (uuid "caadfbaf-a3a1-505c-bcf8-20e76376012a"))(pin "8" (uuid "e68f710e-5eab-538f-a0ae-f509c4317c48"))(instances (project "advmax" (path "/2a9d7f15-6202-5c59-9bb3-a73b31a33191/a689ca4b-82cd-59ce-82ea-fd247917e67b" (reference "DS1") (unit 1)))))
+(symbol (lib_id "advmax:MAX98357A_module") (at 138.43 25.40 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "33eb4801-3376-5fa3-b4cc-745df40fe5b0")
+(property "Reference" "U2" (at 138.43 22.00 0) (effects (font (size 1.27 1.27))))(property "Value" "MAX98357A amplifier, in J8" (at 138.43 47.72 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 138.43 25.4 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 138.43 25.4 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "1f118279-59d4-5a8d-8729-8bafc7471c09"))(pin "2" (uuid "8e86c97f-e4f6-5b64-9a67-e12bbbd00ac0"))(pin "3" (uuid "435e3329-f5f7-58cb-9079-3dbf4c0b1802"))(pin "4" (uuid "26dd9c6a-4c29-5d7c-85ad-4d81ff8c128b"))(pin "5" (uuid "7ae926cd-928b-5873-91ea-a8d9b3811697"))(pin "6" (uuid "9bacb356-c1bb-5588-937b-1fed8b4936d1"))(pin "7" (uuid "fc9a71c0-e67b-5e2d-bbe8-b4660369fca8"))(pin "SPK+" (uuid "c46cbab7-b079-5fb4-b80c-9e1d06e9e022"))(pin "SPK-" (uuid "1f6c066e-84ed-56ab-be22-cd5d6d546417"))(instances (project "advmax" (path "/2a9d7f15-6202-5c59-9bb3-a73b31a33191/a689ca4b-82cd-59ce-82ea-fd247917e67b" (reference "U2") (unit 1)))))
+(symbol (lib_id "advmax:microSD_module") (at 246.38 25.40 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "89a320d9-fd5d-5d2b-88fb-3a51f5f8b3c3")
+(property "Reference" "U3" (at 246.38 22.00 0) (effects (font (size 1.27 1.27))))(property "Value" "microSD reader, in J9" (at 246.38 50.26 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 246.38 25.4 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 246.38 25.4 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "VCC" (uuid "c5905414-af41-5097-898e-b01f6f11f642"))(pin "GND" (uuid "2b35e0bb-cdb5-589e-8582-987c238a717c"))(pin "DO2" (uuid "f0ab6827-9a15-5e93-9a0d-b9d8ab097d79"))(pin "CS" (uuid "f8c80084-933f-558d-b54e-f1ac119a299b"))(pin "CLK" (uuid "095d1575-6cfd-56b8-a6bb-ee47a969137d"))(pin "MOSI" (uuid "c13c55ca-a93f-5b57-abcf-c0a4f4d10005"))(pin "MISO" (uuid "2962595d-a0e9-5add-82f0-99746b4bcc5a"))(pin "DO1" (uuid "430a5037-45c1-5a86-beee-3256ebd224c3"))(instances (project "advmax" (path "/2a9d7f15-6202-5c59-9bb3-a73b31a33191/a689ca4b-82cd-59ce-82ea-fd247917e67b" (reference "U3") (unit 1)))))
+(global_label "GND" (shape passive) (at 33.02 27.94 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "cf70c05c-f614-596a-8f31-a035ed0e41bd"))
+(global_label "+5V" (shape passive) (at 33.02 30.48 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "643cd0f7-9aec-5495-80a2-b9f25533045b"))
+(global_label "LCD_DC" (shape passive) (at 33.02 33.02 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e78c4a73-bf44-5ca1-9663-3f50ef7209ec"))
+(global_label "LCD_CS" (shape passive) (at 33.02 35.56 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e96d29ed-5a9a-5349-ba1a-d90ad68e2a78"))
+(global_label "LCD_SCLK" (shape passive) (at 33.02 38.10 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "606dd568-cd4a-5928-ad7b-cb8343308dcb"))
+(global_label "LCD_MOSI" (shape passive) (at 33.02 40.64 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "be8e3ed8-5cf4-5ed6-8b2f-893591a40b3f"))
+(global_label "LCD_RST" (shape passive) (at 33.02 43.18 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "50d4cebf-ab7f-5ad7-be1a-e2c9e84dc9ac"))
+(global_label "LCD_BL" (shape passive) (at 33.02 45.72 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "b699943d-cf4d-5847-8216-b424f4a401d3"))
+(global_label "+5V" (shape passive) (at 113.03 27.94 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "092c8463-b253-5cf7-9942-1e6c1354eac9"))
+(global_label "+5V" (shape passive) (at 113.03 30.48 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "97cc78eb-6056-5f51-bec3-2ac7904eb6c8"))
+(global_label "I2S_DOUT" (shape passive) (at 113.03 33.02 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6140122d-c281-53dc-8368-287b07202383"))
+(no_connect (at 118.11 35.56) (uuid "66cb2a5d-84c3-5972-a622-d1e5a6ecab87"))
+(global_label "I2S_BCLK" (shape passive) (at 113.03 38.10 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "a772b70d-d90a-57b7-a0de-c0be05a11f08"))
+(global_label "I2S_WS" (shape passive) (at 113.03 40.64 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ce81034a-d0af-5d4e-b8e9-fa22330da2de"))
+(global_label "GND" (shape passive) (at 113.03 43.18 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "943f8a61-405d-5ecf-90f2-dd2cf4f2e0c5"))
+(global_label "+3V3" (shape passive) (at 220.98 27.94 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6beb92cb-1d03-5c33-bb96-0cab18b0a35f"))
+(global_label "GND" (shape passive) (at 220.98 30.48 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ff62ee6b-ff87-5078-8b5b-495caf998994"))
+(no_connect (at 226.06 33.02) (uuid "046b2994-1891-520d-9f34-b0bd16569109"))
+(global_label "SD_CS" (shape passive) (at 220.98 35.56 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d3b4117b-f337-5fb0-81b9-fddba0f5af5a"))
+(global_label "SD_CLK" (shape passive) (at 220.98 38.10 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "16051dc4-6f9b-5522-a218-25b52e2178f7"))
+(global_label "SD_MOSI" (shape passive) (at 220.98 40.64 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "44806c61-ce94-5f85-9ce9-7193e64fb391"))
+(global_label "SD_MISO" (shape passive) (at 220.98 43.18 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "cb6af5cd-f1d6-5bf9-bb5d-7e0a7f36f223"))
+(no_connect (at 226.06 45.72) (uuid "d541d062-a3a6-5ca2-8949-e7bd7aa55529"))
+(global_label "SPK+" (shape passive) (at 163.83 27.94 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0ea86fb7-9f0e-5eba-a212-4229e41751ec"))
+(global_label "SPK-" (shape passive) (at 163.83 30.48 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a769fa7f-6f6f-5248-b930-8673430a35ae"))
+(rectangle (start 12 74) (end 285 136) (stroke (width 0.2) (type dash)) (fill (type none)) (uuid "48b51475-ab2e-582a-911d-319bd7b5edfa"))
+(text "LAFVIN's own sockets on the front of its board, and the speaker's plug" (exclude_from_sim no) (at 14 76 0) (effects (font (size 2 2) (bold yes)) (justify left top)) (uuid "d33b4de6-59ce-59f8-926e-605034b4b4e1"))
+(symbol (lib_id "advmax:Socket_screen_1x8") (at 58.42 87.63 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "dae326eb-69a1-520a-be4a-a27a192ed59d")
+(property "Reference" "J7" (at 58.42 84.23 0) (effects (font (size 1.27 1.27))))(property "Value" "8-hole socket, DISPLAY" (at 58.42 112.49 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 58.42 87.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 58.42 87.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "e47ddc26-b54f-59a1-a1b0-2c8717d1edbf"))(pin "2" (uuid "1f32d290-13d4-54af-8627-121ab2ac823e"))(pin "3" (uuid "41134de9-e2b3-5e60-bbaf-c8259ce62b96"))(pin "4" (uuid "2deb2259-87d8-5535-b435-62ba0ebf38b5"))(pin "5" (uuid "45fd5062-2ed2-5b07-b4b8-2d40ffeee4e8"))(pin "6" (uuid "c19cb78a-35c3-512c-9662-10417edf34c7"))(pin "7" (uuid "0e438c0b-83fb-505d-8820-b7c706ba5df6"))(pin "8" (uuid "a73eb233-d138-5b80-a22f-2a7e738515bf"))(instances (project "advmax" (path "/2a9d7f15-6202-5c59-9bb3-a73b31a33191/a689ca4b-82cd-59ce-82ea-fd247917e67b" (reference "J7") (unit 1)))))
+(symbol (lib_id "advmax:Socket_amplifier_1x7") (at 119.38 87.63 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "807aa072-6d1a-5334-a161-ec2fdab1cd26")
+(property "Reference" "J8" (at 119.38 84.23 0) (effects (font (size 1.27 1.27))))(property "Value" "7-hole socket, Amplifier Module" (at 119.38 109.95 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 119.38 87.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 119.38 87.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "1d28b5b3-f7ed-58c4-a827-9e39ebf7ca9b"))(pin "2" (uuid "8e84f8e3-7960-512b-88dd-58e67ba50047"))(pin "3" (uuid "65e7bd9d-e4bf-5134-8420-e65251ee878c"))(pin "4" (uuid "543f016d-6475-5d95-b24e-9a5983e56a2d"))(pin "5" (uuid "a2495b36-d15b-5e87-9d25-343772930c95"))(pin "6" (uuid "4f3677e0-f03c-5571-9949-935cef84913e"))(pin "7" (uuid "7251546b-3195-5a80-be01-e2c293ea9307"))(instances (project "advmax" (path "/2a9d7f15-6202-5c59-9bb3-a73b31a33191/a689ca4b-82cd-59ce-82ea-fd247917e67b" (reference "J8") (unit 1)))))
+(symbol (lib_id "advmax:Socket_TFCard_1x8") (at 181.61 87.63 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b22500d3-fdea-5d2d-bf82-19665de06553")
+(property "Reference" "J9" (at 181.61 84.23 0) (effects (font (size 1.27 1.27))))(property "Value" "8-hole socket, TFCard Module" (at 181.61 112.49 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 181.61 87.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 181.61 87.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "b2598a19-703d-5eff-b320-ae2da9910fed"))(pin "2" (uuid "6bd44169-aab4-5409-8e1e-01441318bcd7"))(pin "3" (uuid "40d5df75-4d3f-5988-8705-1ce909da868e"))(pin "4" (uuid "9df78e80-5965-5c5d-997a-635a8c888a97"))(pin "5" (uuid "c599384c-a072-5e42-8962-12a7596a24ce"))(pin "6" (uuid "d576da76-81f9-5fa2-8413-bffdf9cc9a63"))(pin "7" (uuid "7a687e6f-1047-5411-a6d4-681aaf791b7e"))(pin "8" (uuid "d8c3eefb-5317-5842-b9fe-fcdc688b6858"))(instances (project "advmax" (path "/2a9d7f15-6202-5c59-9bb3-a73b31a33191/a689ca4b-82cd-59ce-82ea-fd247917e67b" (reference "J9") (unit 1)))))
+(global_label "GND" (shape passive) (at 33.02 90.17 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "0578e9c0-9906-572c-8374-6a30cf093f1c"))
+(global_label "+5V" (shape passive) (at 33.02 92.71 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "cd0dc1bd-577c-525f-8579-9b399ee2f3ee"))
+(global_label "LCD_DC" (shape passive) (at 33.02 95.25 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "59874773-d511-52b4-b6a5-c5567b57e1c5"))
+(global_label "LCD_CS" (shape passive) (at 33.02 97.79 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "b83bb5ee-7c1b-576e-bca8-2c6a6f793608"))
+(global_label "LCD_SCLK" (shape passive) (at 33.02 100.33 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "be345d3e-08e0-513a-8cf9-9534ad65f933"))
+(global_label "LCD_MOSI" (shape passive) (at 33.02 102.87 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "af8c55bc-bc67-5c0a-8c7b-f4a70cdd6f31"))
+(global_label "LCD_RST" (shape passive) (at 33.02 105.41 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e11f2cc4-a5da-58fd-b530-70ce0d3aaa1e"))
+(global_label "LCD_BL" (shape passive) (at 33.02 107.95 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7fa7e144-1e72-5918-ac18-fc3b5240032f"))
+(global_label "+5V" (shape passive) (at 93.98 90.17 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "b7b8050a-add8-553c-abb7-425fd0602a51"))
+(global_label "+5V" (shape passive) (at 93.98 92.71 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ca3dfdc7-ff77-51f4-a333-eb991074783f"))
+(global_label "I2S_DOUT" (shape passive) (at 93.98 95.25 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "2ac9a1fc-085f-5393-b69e-e0e3bdd213a9"))
+(no_connect (at 99.06 97.79) (uuid "fc480132-7ed3-5e50-b11f-30d64267c257"))
+(global_label "I2S_BCLK" (shape passive) (at 93.98 100.33 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "55bbf896-0127-5e3c-8abf-634f3a916dd1"))
+(global_label "I2S_WS" (shape passive) (at 93.98 102.87 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d89d9485-27c8-57c1-a65d-9bc66186c316"))
+(global_label "GND" (shape passive) (at 93.98 105.41 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6bcaf732-34a3-5ef6-b388-ebccc8fa176d"))
+(global_label "+3V3" (shape passive) (at 156.21 90.17 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "c219111e-7090-5f02-8a7a-cf55141cacd3"))
+(global_label "GND" (shape passive) (at 156.21 92.71 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "fdd2f6a1-dbeb-5405-8ad9-71c88972074c"))
+(no_connect (at 161.29 95.25) (uuid "35c1a6f0-3893-5da8-84cc-2445c407233c"))
+(global_label "SD_CS" (shape passive) (at 156.21 97.79 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "658893ff-7124-554b-b7ef-2399704515d3"))
+(global_label "SD_CLK" (shape passive) (at 156.21 100.33 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "c9f22e03-c06f-531f-8b0a-4ad11e5b02b2"))
+(global_label "SD_MOSI" (shape passive) (at 156.21 102.87 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "0bb9d284-d35d-51c0-9ac9-10f5521c49a2"))
+(global_label "SD_MISO" (shape passive) (at 156.21 105.41 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "688063ac-7c27-5ed3-89f1-86e8b9e91c24"))
+(no_connect (at 161.29 107.95) (uuid "5e13ddc6-9c91-5bbd-9d3a-c925c554c7cd"))
+(symbol (lib_id "advmax:Speaker_plug_1x2") (at 246.38 87.63 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1c88e095-b2ee-50ee-9e6d-4b2baccff54b")
+(property "Reference" "J10" (at 246.38 84.23 0) (effects (font (size 1.27 1.27))))(property "Value" "White 2-pin plug on U2" (at 246.38 97.25 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 246.38 87.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 246.38 87.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "f0a67183-0522-5201-94e3-ffa54f07e803"))(pin "2" (uuid "1009b820-4c15-5ac2-9a73-71f7fc768ed2"))(instances (project "advmax" (path "/2a9d7f15-6202-5c59-9bb3-a73b31a33191/a689ca4b-82cd-59ce-82ea-fd247917e67b" (reference "J10") (unit 1)))))
+(global_label "SPK+" (shape passive) (at 220.98 90.17 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "badc7fea-aa4b-5331-aa19-e60f8cfb886a"))
+(global_label "SPK-" (shape passive) (at 220.98 92.71 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "9f33d0f6-e57c-52e5-874a-ba3547e115f0"))
+(symbol (lib_id "advmax:Speaker") (at 256.54 118.11 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "250d0534-ddb5-5a01-bbc1-ec1da252ad22")
+(property "Reference" "LS1" (at 256.54 113.91 0) (effects (font (size 1.27 1.27))))(property "Value" "Speaker, glued on the back" (at 256.54 126.11 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 256.54 118.11 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 256.54 118.11 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "e27c5f7e-f819-5db1-acac-ae826882067b"))(pin "2" (uuid "e8027d3d-cf72-5033-ae03-9a0fe6525df9"))(instances (project "advmax" (path "/2a9d7f15-6202-5c59-9bb3-a73b31a33191/a689ca4b-82cd-59ce-82ea-fd247917e67b" (reference "LS1") (unit 1)))))
+(global_label "SPK+" (shape passive) (at 246.38 118.11 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e4e7f2df-4e37-52f2-8881-929b9ebb5826"))
+(global_label "SPK-" (shape passive) (at 246.38 120.65 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4b4ca14f-1159-5ed3-88d8-df11ce221f3c"))
+(symbol (lib_id "advmax:SW_Push") (at 59.69 127.00 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "262bc619-8c35-59aa-be31-9187df4eb51e")
+(property "Reference" "SW1" (at 59.69 122.80 0) (effects (font (size 1.27 1.27))))(property "Value" "MENU button, used as RESET" (at 59.69 131.00 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 59.69 127.0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 59.69 127.0 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "36cf4c60-ed43-5982-aaa8-917be1d1fcc3"))(pin "2" (uuid "c661cc6d-ec3c-5ee3-abfb-991c04e5df7c"))(instances (project "advmax" (path "/2a9d7f15-6202-5c59-9bb3-a73b31a33191/a689ca4b-82cd-59ce-82ea-fd247917e67b" (reference "SW1") (unit 1)))))
+(global_label "BTN_RST" (shape passive) (at 49.53 127.00 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e82c0ede-ca81-528a-a8d0-7394809ecd39"))
+(global_label "GND" (shape passive) (at 69.85 127.00 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9d2134b4-7716-524c-8d55-c98a79b50215"))
+(symbol (lib_id "advmax:SW_Push") (at 129.54 127.00 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1e720b7a-ccc2-5880-8b05-925637723abe")
+(property "Reference" "SW2" (at 129.54 122.80 0) (effects (font (size 1.27 1.27))))(property "Value" "OPTION button, used as GO" (at 129.54 131.00 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 129.54 127.0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 129.54 127.0 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "680286e6-a737-5d85-94d0-61d2d8cfdc9f"))(pin "2" (uuid "46face5b-4f21-5d80-8898-41b5cee165ce"))(instances (project "advmax" (path "/2a9d7f15-6202-5c59-9bb3-a73b31a33191/a689ca4b-82cd-59ce-82ea-fd247917e67b" (reference "SW2") (unit 1)))))
+(global_label "BTN_GO" (shape passive) (at 119.38 127.00 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "a76a6f9c-7781-5e21-9b37-9beb729d5714"))
+(global_label "GND" (shape passive) (at 139.70 127.00 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "37bcd0dc-e6b7-511e-bd79-c0d48de66429"))
+(text "Supply pins follow the wiring table in LAFVIN's web guide: screen and amplifier on 5V, card reader on 3V3, amplifier SD joined to its VCC.\nThat table is for their breadboard version, so meter check 4 still confirms the board. No wiring changes either way.\nJ9's pin order is the order of that table. Compare it with the print on the module.\n\nLAFVIN publishes no schematic that I could find, so this page is a reconstruction from its source code\n(LAFVIN-Retro-Game-Kit, dev branch, targets/esp32-s3-devkit/config.h), its web guide and its photos.\nThe board has no USB, battery or headphone port of its own. The board is cut 75 mm from its top edge.\nMENU and OPTION stay, as RESET and GO. The d-pad, SELECT, START, SW-A and SW-B are cut off. UP's four pads stay, on position 11." (exclude_from_sim no) (at 14 141 0) (effects (font (size 1.6 1.6)) (justify left top)) (uuid "fd9010bb-2d93-5981-9435-f843bbf661a7"))
+(wire (pts (xy 33.02 27.94) (xy 38.10 27.94)) (stroke (width 0) (type default)) (uuid "7559354d-a7f0-5cff-8c7a-2728859861a9"))
+(wire (pts (xy 33.02 30.48) (xy 38.10 30.48)) (stroke (width 0) (type default)) (uuid "eaf3a356-9a67-5873-a8c0-20952b6de17b"))
+(wire (pts (xy 33.02 33.02) (xy 38.10 33.02)) (stroke (width 0) (type default)) (uuid "cf342154-1f14-527b-a57e-0bc746c73957"))
+(wire (pts (xy 33.02 35.56) (xy 38.10 35.56)) (stroke (width 0) (type default)) (uuid "8906c692-6a85-5640-b7ed-03d4a77715fc"))
+(wire (pts (xy 33.02 38.10) (xy 38.10 38.10)) (stroke (width 0) (type default)) (uuid "e00a5b59-ab83-5b37-960a-df681ec9bb3a"))
+(wire (pts (xy 33.02 40.64) (xy 38.10 40.64)) (stroke (width 0) (type default)) (uuid "15379213-ebaf-5c79-a8ff-c1920cd6c914"))
+(wire (pts (xy 33.02 43.18) (xy 38.10 43.18)) (stroke (width 0) (type default)) (uuid "b8fe0769-71ce-5c17-8fd5-9878358d9aea"))
+(wire (pts (xy 33.02 45.72) (xy 38.10 45.72)) (stroke (width 0) (type default)) (uuid "be8943e5-b31b-5105-a1c7-01b253b83a94"))
+(wire (pts (xy 113.03 27.94) (xy 118.11 27.94)) (stroke (width 0) (type default)) (uuid "4832b8bd-2c25-5b42-b23a-d0a263cb2b4e"))
+(wire (pts (xy 113.03 30.48) (xy 118.11 30.48)) (stroke (width 0) (type default)) (uuid "a9f949ce-8780-5e69-b3db-d2aa88ea8293"))
+(wire (pts (xy 113.03 33.02) (xy 118.11 33.02)) (stroke (width 0) (type default)) (uuid "aea854df-54ef-599c-b035-aa39bf6dfa9d"))
+(wire (pts (xy 113.03 38.10) (xy 118.11 38.10)) (stroke (width 0) (type default)) (uuid "93905c07-d149-5d79-9401-0353be249a17"))
+(wire (pts (xy 113.03 40.64) (xy 118.11 40.64)) (stroke (width 0) (type default)) (uuid "953bb5b7-ee20-51d7-b9e4-f8364959baa5"))
+(wire (pts (xy 113.03 43.18) (xy 118.11 43.18)) (stroke (width 0) (type default)) (uuid "a0018bce-00d0-5396-9e82-442635f01b7b"))
+(wire (pts (xy 220.98 27.94) (xy 226.06 27.94)) (stroke (width 0) (type default)) (uuid "17f41947-c96c-58dc-8e30-b6cd2c03d38d"))
+(wire (pts (xy 220.98 30.48) (xy 226.06 30.48)) (stroke (width 0) (type default)) (uuid "018bcd20-b1cc-5108-9dde-1733d61e8f1a"))
+(wire (pts (xy 220.98 35.56) (xy 226.06 35.56)) (stroke (width 0) (type default)) (uuid "e85ae50f-53e1-5559-af31-bea757db84dd"))
+(wire (pts (xy 220.98 38.10) (xy 226.06 38.10)) (stroke (width 0) (type default)) (uuid "6ebb961f-3bbc-555e-b58b-bef78b751db2"))
+(wire (pts (xy 220.98 40.64) (xy 226.06 40.64)) (stroke (width 0) (type default)) (uuid "027fbac6-6b6d-5924-81ef-bb2f7e9d845d"))
+(wire (pts (xy 220.98 43.18) (xy 226.06 43.18)) (stroke (width 0) (type default)) (uuid "a1140190-bbd7-5140-9fee-43e47b163b77"))
+(wire (pts (xy 158.75 27.94) (xy 163.83 27.94)) (stroke (width 0) (type default)) (uuid "169b9e36-7ac6-5e01-9ca2-ce5ac2531483"))
+(wire (pts (xy 158.75 30.48) (xy 163.83 30.48)) (stroke (width 0) (type default)) (uuid "0dc69477-cdbf-5e17-b5c4-a6eec5bc562d"))
+(wire (pts (xy 33.02 90.17) (xy 38.10 90.17)) (stroke (width 0) (type default)) (uuid "89929c61-0c9e-590b-8644-57958df2a21c"))
+(wire (pts (xy 33.02 92.71) (xy 38.10 92.71)) (stroke (width 0) (type default)) (uuid "c4bb6e4f-a929-597b-b0af-96cf922b1fff"))
+(wire (pts (xy 33.02 95.25) (xy 38.10 95.25)) (stroke (width 0) (type default)) (uuid "50a6dbed-bda0-5dd8-a3d7-57b492f5efdf"))
+(wire (pts (xy 33.02 97.79) (xy 38.10 97.79)) (stroke (width 0) (type default)) (uuid "3fa79298-c6cf-529d-bd4b-d046508166ee"))
+(wire (pts (xy 33.02 100.33) (xy 38.10 100.33)) (stroke (width 0) (type default)) (uuid "8ff0179f-04de-5e70-8ade-026986297ace"))
+(wire (pts (xy 33.02 102.87) (xy 38.10 102.87)) (stroke (width 0) (type default)) (uuid "0d20c2e6-65e6-5239-aaef-3be6ae5744de"))
+(wire (pts (xy 33.02 105.41) (xy 38.10 105.41)) (stroke (width 0) (type default)) (uuid "ba9032a0-843d-55af-8635-6aa3efe2b13b"))
+(wire (pts (xy 33.02 107.95) (xy 38.10 107.95)) (stroke (width 0) (type default)) (uuid "003607e3-e4b8-52c2-b9f9-ed395f0e97a3"))
+(wire (pts (xy 93.98 90.17) (xy 99.06 90.17)) (stroke (width 0) (type default)) (uuid "54332c62-07f7-5ac1-b6e6-61edce1c25df"))
+(wire (pts (xy 93.98 92.71) (xy 99.06 92.71)) (stroke (width 0) (type default)) (uuid "cfb0ff47-8e08-5c91-bba2-c056c0a194a2"))
+(wire (pts (xy 93.98 95.25) (xy 99.06 95.25)) (stroke (width 0) (type default)) (uuid "d5286e0b-d9e9-5902-b3f6-7f0dfda7bf77"))
+(wire (pts (xy 93.98 100.33) (xy 99.06 100.33)) (stroke (width 0) (type default)) (uuid "0c7b3b37-cef9-55ca-992b-77c5a762a1e0"))
+(wire (pts (xy 93.98 102.87) (xy 99.06 102.87)) (stroke (width 0) (type default)) (uuid "7989a107-6c98-5241-9196-3d84c0d8c2af"))
+(wire (pts (xy 93.98 105.41) (xy 99.06 105.41)) (stroke (width 0) (type default)) (uuid "56868d84-a4e0-5d16-9c2e-350adbe26f67"))
+(wire (pts (xy 156.21 90.17) (xy 161.29 90.17)) (stroke (width 0) (type default)) (uuid "978ad439-2e0a-5bcb-8429-3f6552eb96ab"))
+(wire (pts (xy 156.21 92.71) (xy 161.29 92.71)) (stroke (width 0) (type default)) (uuid "fdafea54-0536-5d62-92ae-4d94fb9f5171"))
+(wire (pts (xy 156.21 97.79) (xy 161.29 97.79)) (stroke (width 0) (type default)) (uuid "83254310-c891-5a62-84e1-0e658e16a341"))
+(wire (pts (xy 156.21 100.33) (xy 161.29 100.33)) (stroke (width 0) (type default)) (uuid "ed8d0202-4121-5bef-ac20-339c672f3a3a"))
+(wire (pts (xy 156.21 102.87) (xy 161.29 102.87)) (stroke (width 0) (type default)) (uuid "65026e96-d814-5a79-aa45-5d8cf17b4097"))
+(wire (pts (xy 156.21 105.41) (xy 161.29 105.41)) (stroke (width 0) (type default)) (uuid "725512d7-2eea-5ab7-818b-23cf288eb5f1"))
+(wire (pts (xy 220.98 90.17) (xy 226.06 90.17)) (stroke (width 0) (type default)) (uuid "2baa48e1-7826-50bc-8d91-e9d0711b0a09"))
+(wire (pts (xy 220.98 92.71) (xy 226.06 92.71)) (stroke (width 0) (type default)) (uuid "d577441b-1aa8-5204-a902-62d5b33bb5c2"))
+(wire (pts (xy 246.38 118.11) (xy 251.46 118.11)) (stroke (width 0) (type default)) (uuid "0ae40a47-610c-52d8-8027-10ac91db97e9"))
+(wire (pts (xy 246.38 120.65) (xy 251.46 120.65)) (stroke (width 0) (type default)) (uuid "0f3bfc45-68d6-5947-b470-4d608bcc5f91"))
+(wire (pts (xy 49.53 127.00) (xy 54.61 127.00)) (stroke (width 0) (type default)) (uuid "2ade3904-696c-5435-afea-13a8308f2bbb"))
+(wire (pts (xy 64.77 127.00) (xy 69.85 127.00)) (stroke (width 0) (type default)) (uuid "e541df85-8198-544c-a3ed-2a23a3ed5baa"))
+(wire (pts (xy 119.38 127.00) (xy 124.46 127.00)) (stroke (width 0) (type default)) (uuid "147c0d2f-1aa9-5d41-b87e-b453ad5ce5a2"))
+(wire (pts (xy 134.62 127.00) (xy 139.70 127.00)) (stroke (width 0) (type default)) (uuid "1df9866e-d3f0-542f-80c6-a978cea396c5")))

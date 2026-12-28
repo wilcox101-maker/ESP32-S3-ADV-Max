@@ -1,0 +1,313 @@
+(kicad_sch (version 20231120) (generator "eeschema") (generator_version "8.0") (uuid "3d99742f-1ec3-5e1a-88ec-1942560d14b1") (paper "A4")
+(title_block (title "Headphones, microphone, motion and infrared") (date "2026-12-28") (rev "1") (company "ADV Max") (comment 1 "Desk design: checked against datasheets and source code, not yet on hardware"))
+(lib_symbols (symbol "advmax:AudioJack4"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AudioJack4"
+			(at 0 6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Audio Jack, 4 Poles (TRRS)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "audio jack receptacle stereo headphones TRRS connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Jack*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "AudioJack4_0_1"
+			(rectangle
+				(start -6.35 -5.08)
+				(end -7.62 -7.62)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -5.08) (xy 0.635 -5.715) (xy 1.27 -5.08) (xy 2.54 -5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.715 -5.08) (xy -5.08 -5.715) (xy -4.445 -5.08) (xy -4.445 2.54) (xy 2.54 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.905 -5.08) (xy -1.27 -5.715) (xy -0.635 -5.08) (xy -0.635 -2.54) (xy 2.54 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 0) (xy -2.54 0) (xy -2.54 -5.08) (xy -3.175 -5.715) (xy -3.81 -5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.54 3.81)
+				(end -6.35 -7.62)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "AudioJack4_1_1"
+			(pin passive line
+				(at 5.08 -2.54 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "R1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "R2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 2.54 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -5.08 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "T"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+(symbol "advmax:BMI270_module" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
+(property "Value" "BMI270_module" (at 0 -14.2 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "BMI270_module_0_1" (rectangle (start -15.24 0) (end 15.24 -12.7) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "BMI270_module_1_1"
+(pin power_in line (at -20.32 -2.54 0) (length 5.08) (name "VCC" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at -20.32 -5.08 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+(pin input line (at -20.32 -7.62 0) (length 5.08) (name "SCL" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+(pin bidirectional line (at -20.32 -10.16 0) (length 5.08) (name "SDA" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))))
+(symbol "advmax:Grove_Infrared_Emitter" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
+(property "Value" "Grove_Infrared_Emitter" (at 0 -14.2 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "Grove_Infrared_Emitter_0_1" (rectangle (start -15.24 0) (end 15.24 -12.7) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "Grove_Infrared_Emitter_1_1"
+(pin input line (at -20.32 -2.54 0) (length 5.08) (name "SIG/yellow" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+(pin no_connect line (at -20.32 -5.08 0) (length 5.08) (name "NC/white" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at -20.32 -7.62 0) (length 5.08) (name "VCC/red" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at -20.32 -10.16 0) (length 5.08) (name "GND/black" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))))
+(symbol "advmax:M5Stack_Atomic_Audio-3.5_Base" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
+(property "Value" "M5Stack_Atomic_Audio-3.5_Base" (at 0 -19.28 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "M5Stack_Atomic_Audio-3.5_Base_0_1" (rectangle (start -17.78 0) (end 17.78 -17.78) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "M5Stack_Atomic_Audio-3.5_Base_1_1"
+(pin no_connect line (at -22.86 -2.54 0) (length 5.08) (name "3V3" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+(pin input line (at -22.86 -5.08 0) (length 5.08) (name "DSIN/sound" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+(pin input line (at -22.86 -7.62 0) (length 5.08) (name "LRCK" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+(pin output line (at -22.86 -10.16 0) (length 5.08) (name "AOUT/mic" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
+(pin input line (at -22.86 -12.70 0) (length 5.08) (name "SCLK" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))
+(pin bidirectional line (at 22.86 -2.54 180) (length 5.08) (name "SCL" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+(pin bidirectional line (at 22.86 -5.08 180) (length 5.08) (name "SDA" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at 22.86 -7.62 180) (length 5.08) (name "5V" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at 22.86 -10.16 180) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))
+(pin output line (at 22.86 -12.70 180) (length 5.08) (name "HP_OUT" (effects (font (size 1.27 1.27)))) (number "HP" (effects (font (size 1.27 1.27)))))
+(pin passive line (at 22.86 -15.24 180) (length 5.08) (name "HP_MIC" (effects (font (size 1.27 1.27)))) (number "MIC" (effects (font (size 1.27 1.27))))))))
+(rectangle (start 12 12) (end 146 96) (stroke (width 0.2) (type dash)) (fill (type none)) (uuid "a154f476-04c2-5954-9bcb-2a5a40ea046c"))
+(text "Sound chip, microphone and headphone jack (ES8311, as in the ADV)" (exclude_from_sim no) (at 14 14 0) (effects (font (size 2 2) (bold yes)) (justify left top)) (uuid "5d8b1c46-9116-5531-98d1-14d7e7e52db5"))
+(symbol (lib_id "advmax:M5Stack_Atomic_Audio-3.5_Base") (at 62.23 24.13 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2c472e4e-cf77-5d9e-a7ee-82170371df6b")
+(property "Reference" "U4" (at 62.23 20.73 0) (effects (font (size 1.27 1.27))))(property "Value" "M5Stack Atomic Audio-3.5 Base (A166): ES8311 0x18, I/O chip 0x43" (at 62.23 43.91 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 62.230000000000004 24.13 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 62.230000000000004 24.13 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "7b2fbac8-7a4e-5844-92a7-cdd8af5164ae"))(pin "3" (uuid "a24d7d59-bf34-58e8-bcde-53b31e6cbf4c"))(pin "5" (uuid "3c8978f5-1dc8-574a-ba5f-f9dfa08059f8"))(pin "7" (uuid "a50f99e8-29a1-56de-b2e6-78fc886fb0a7"))(pin "9" (uuid "6aa0742e-ac3c-5471-b34f-f8d68bb39111"))(pin "2" (uuid "c4c62cf2-ae0a-539d-b378-c1d90b378d5e"))(pin "4" (uuid "70bb7328-d687-5d05-82a9-f34b4fd6b6d2"))(pin "6" (uuid "d1010388-99ff-5ff9-976f-ea3830d5cb2e"))(pin "8" (uuid "f6686f05-9757-5d95-83b5-737a41560c5c"))(pin "HP" (uuid "f6bbda07-1650-55f6-a462-7aaf5f9627d6"))(pin "MIC" (uuid "736e82d9-5ffa-59dd-918d-38588cd2de8b"))(instances (project "advmax" (path "/2a9d7f15-6202-5c59-9bb3-a73b31a33191/3e192c23-8c95-52d4-a264-cdb90377aff9" (reference "U4") (unit 1)))))
+(symbol (lib_id "advmax:AudioJack4") (at 118.11 58.42 180) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f2032f87-9739-5fad-b893-760d02811267")
+(property "Reference" "J6" (at 118.11 49.02 0) (effects (font (size 1.27 1.27))))(property "Value" "3.5 mm TRRS, PJ-342 (CTIA)" (at 120.11 64.82 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 118.11 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 118.11 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "T" (uuid "d9f2a141-8672-56d6-90f0-b56a7e9d6324"))(pin "R1" (uuid "ee4afb42-5a21-515b-9943-1ec6eb265875"))(pin "R2" (uuid "22bbabb5-ee5a-5e9a-8ca4-70da986b3308"))(pin "S" (uuid "2762141f-6e0f-5aa9-b7c0-7a946901f1b9"))(instances (project "advmax" (path "/2a9d7f15-6202-5c59-9bb3-a73b31a33191/3e192c23-8c95-52d4-a264-cdb90377aff9" (reference "J6") (unit 1)))))
+(global_label "HP_OUT" (shape passive) (at 105.41 53.34 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "2ba6e639-7e5f-581c-b7c0-0e2307b5ca1a"))
+(global_label "HP_OUT" (shape passive) (at 105.41 55.88 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "283b760a-c02c-5243-a592-275b87b38810"))
+(global_label "GND" (shape passive) (at 105.41 58.42 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "3521aa43-e6d9-5ad0-b415-783ccc40a44e"))
+(global_label "HP_MIC" (shape passive) (at 105.41 60.96 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ea243755-c098-57e8-ade6-e0ba035ffef1"))
+(text "J6 is built into the base. No wire to fit.\nTip and first ring carry the same mono sound,\nas on the ADV. Second ring is ground and the\nsleeve is a headset microphone.\nA plug mutes the base's own speaker.\nInside: OUTP, 1 uF, 10R, then the jack.\nThe ADV uses 22 uF and 10R." (exclude_from_sim no) (at 16 58 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid "357d00b8-e45b-53b4-a2bd-c81ad8e8ffe5"))
+(global_label "HP_OUT" (shape passive) (at 90.17 36.83 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "989638e9-64dc-5d2a-ad07-37b000dcd2a2"))
+(global_label "HP_MIC" (shape passive) (at 90.17 39.37 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "eb3ea802-1795-5bd0-ad22-b7d52221b5c8"))
+(global_label "I2S_DOUT" (shape passive) (at 34.29 29.21 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "bb069f39-877a-559d-8e8d-4872566b65c1"))
+(global_label "I2S_WS" (shape passive) (at 34.29 31.75 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "1eb74411-5272-5303-882a-bc1a1957f50c"))
+(global_label "I2S_DIN" (shape passive) (at 34.29 34.29 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "91b52631-35ea-5c06-9f3c-c4352e4886ee"))
+(global_label "I2S_BCLK" (shape passive) (at 34.29 36.83 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "c68003a9-ed61-5fc6-b838-f33598035de2"))
+(global_label "I2C_SCL" (shape passive) (at 90.17 26.67 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "bf722dad-b29c-592f-b930-77dd5b4d7b5a"))
+(global_label "I2C_SDA" (shape passive) (at 90.17 29.21 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4b4db82b-8b85-58c8-ba7b-37599c4ecfc3"))
+(global_label "+5V" (shape passive) (at 90.17 31.75 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5ebb12ce-9188-5e45-a0d0-a9f66f5cb332"))
+(global_label "GND" (shape passive) (at 90.17 34.29 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "72963e1c-0ae6-528e-984d-88f76970fe45"))
+(rectangle (start 150 12) (end 285 52) (stroke (width 0.2) (type dash)) (fill (type none)) (uuid "501d16f2-5c18-5e5a-8257-90d4cf09107e"))
+(text "Motion sensor" (exclude_from_sim no) (at 152 14 0) (effects (font (size 2 2) (bold yes)) (justify left top)) (uuid "b7cb3a4f-4f08-574c-924b-be3167ac46d6"))
+(symbol (lib_id "advmax:BMI270_module") (at 218.44 24.13 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "206b7bf1-4eb2-51b1-ab73-f8f562a712fd")
+(property "Reference" "U5" (at 218.44 20.73 0) (effects (font (size 1.27 1.27))))(property "Value" "BMI270, I2C 0x68 or 0x69" (at 218.44 38.83 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 218.44 24.13 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 218.44 24.13 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "b2d47e8b-71e6-5369-b979-c1830d09df2c"))(pin "2" (uuid "b97bc809-ed7a-5fca-b916-65a22ba2818c"))(pin "3" (uuid "3a811a3b-737f-5a7b-b8ad-1778d3ad72d2"))(pin "4" (uuid "bf1e1ccc-c0fd-53aa-8bc6-5e75bef89660"))(instances (project "advmax" (path "/2a9d7f15-6202-5c59-9bb3-a73b31a33191/3e192c23-8c95-52d4-a264-cdb90377aff9" (reference "U5") (unit 1)))))
+(global_label "+3V3" (shape passive) (at 193.04 26.67 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "92ee9c4d-5c00-5503-b021-614623f77ccb"))
+(global_label "GND" (shape passive) (at 193.04 29.21 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f5e6aa1f-3efc-5f9c-a095-69e34fbf8509"))
+(global_label "I2C_SCL" (shape passive) (at 193.04 31.75 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "c98289c4-d7a6-51db-a651-1129aef43a78"))
+(global_label "I2C_SDA" (shape passive) (at 193.04 34.29 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "658f5c4b-4f47-5e42-8fcf-b84ac8703d46"))
+(rectangle (start 150 56) (end 285 124) (stroke (width 0.2) (type dash)) (fill (type none)) (uuid "21eed5b2-b24f-5878-839a-f88927c7e960"))
+(text "Infrared transmitter" (exclude_from_sim no) (at 152 58 0) (effects (font (size 2 2) (bold yes)) (justify left top)) (uuid "1bb39595-936f-568b-b951-4080792976c5"))
+(symbol (lib_id "advmax:Grove_Infrared_Emitter") (at 218.44 69.85 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a2f95da6-e4bd-504c-a827-d28078c5d7c0")
+(property "Reference" "U6" (at 218.44 66.45 0) (effects (font (size 1.27 1.27))))(property "Value" "Seeed Grove Infrared Emitter v1.1" (at 218.44 84.55 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 218.44 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 218.44 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "0fbbc824-7884-5369-98f0-d42332131501"))(pin "2" (uuid "3c293b6e-458e-5a9c-8c8f-9443c105a67f"))(pin "3" (uuid "524ce1f4-76b6-5769-9713-6bbb9be24c38"))(pin "4" (uuid "95402145-e007-59dc-b0a6-aa40f4be0f42"))(instances (project "advmax" (path "/2a9d7f15-6202-5c59-9bb3-a73b31a33191/3e192c23-8c95-52d4-a264-cdb90377aff9" (reference "U6") (unit 1)))))
+(global_label "IR_TX" (shape passive) (at 193.04 72.39 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "0e1c6174-b68f-553d-82f0-7063a07775b7"))
+(global_label "+3V3" (shape passive) (at 193.04 77.47 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5ea6528d-308a-54b5-b6ce-a7a0b210ff87"))
+(global_label "GND" (shape passive) (at 193.04 80.01 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "597eb958-c974-5d96-9440-1577dfa5d797"))
+(text "Inside: NPN transistor S9013, 1k to its base, 22k to GND, 11R and a TSAL6200 LED.\nA high signal lights the LED, and it stays off while the ESP32-S3 starts." (exclude_from_sim no) (at 154 96 0) (effects (font (size 1.6 1.6)) (justify left top)) (uuid "16212ce4-97e2-5e64-aacb-4ab9255eafeb"))
+(text "Notes\n1. The base's DSIN and AOUT are named from its own side: DSIN takes sound data, AOUT gives microphone data.\n2. U2 on the LAFVIN board and U4 share the same three sound lines, so both speakers play. Headphones mute only U4.\n    Pull the three wires to LAFVIN positions 9, 10 and 3 to silence U2.\n3. U4 makes its own 3.3 V from 5 V, and M5Stack's schematic shows its 3V3 pin joined to nothing. Without 5 V it does not work." (exclude_from_sim no) (at 14 130 0) (effects (font (size 1.6 1.6)) (justify left top)) (uuid "e039f492-5775-5ddc-8141-f06ceb8223aa"))
+(wire (pts (xy 105.41 53.34) (xy 113.03 53.34)) (stroke (width 0) (type default)) (uuid "ed1ba261-3a31-53a3-8d02-94813c1c818f"))
+(wire (pts (xy 105.41 55.88) (xy 113.03 55.88)) (stroke (width 0) (type default)) (uuid "076a9ea5-15ab-50f9-a998-ede3fa4d7c59"))
+(wire (pts (xy 105.41 58.42) (xy 113.03 58.42)) (stroke (width 0) (type default)) (uuid "c99ece49-526a-5347-992d-c4ef69256c38"))
+(wire (pts (xy 105.41 60.96) (xy 113.03 60.96)) (stroke (width 0) (type default)) (uuid "6221f0ae-baf3-53a7-b38e-66b19153d771"))
+(wire (pts (xy 85.09 36.83) (xy 90.17 36.83)) (stroke (width 0) (type default)) (uuid "6fdaa5a3-918e-58a7-8693-bc9307eaa12c"))
+(wire (pts (xy 85.09 39.37) (xy 90.17 39.37)) (stroke (width 0) (type default)) (uuid "c0fb7748-6feb-5c84-a4b3-5cd8d86b1d9e"))
+(wire (pts (xy 34.29 29.21) (xy 39.37 29.21)) (stroke (width 0) (type default)) (uuid "4d16e3f5-c778-54a1-9e71-c88746730061"))
+(wire (pts (xy 34.29 31.75) (xy 39.37 31.75)) (stroke (width 0) (type default)) (uuid "09480acf-4f00-5d6e-811e-99d5f220c2cb"))
+(wire (pts (xy 34.29 34.29) (xy 39.37 34.29)) (stroke (width 0) (type default)) (uuid "3a71174c-99be-5571-9099-4b219385ce02"))
+(wire (pts (xy 34.29 36.83) (xy 39.37 36.83)) (stroke (width 0) (type default)) (uuid "3f7ae3bd-fde6-586f-91b2-7e6f5625e273"))
+(wire (pts (xy 85.09 26.67) (xy 90.17 26.67)) (stroke (width 0) (type default)) (uuid "47312c1a-f5c2-5c66-93db-7b2435828b58"))
+(wire (pts (xy 85.09 29.21) (xy 90.17 29.21)) (stroke (width 0) (type default)) (uuid "f66f543d-9fb9-5cb2-b26e-0d90f01ca9ba"))
+(wire (pts (xy 85.09 31.75) (xy 90.17 31.75)) (stroke (width 0) (type default)) (uuid "dacbb2dd-a5dc-51c7-ae52-52f0978f0ae1"))
+(wire (pts (xy 85.09 34.29) (xy 90.17 34.29)) (stroke (width 0) (type default)) (uuid "252dbd5b-c780-5970-9162-72448c00ca57"))
+(wire (pts (xy 193.04 26.67) (xy 198.12 26.67)) (stroke (width 0) (type default)) (uuid "67e2f2e0-64cf-59aa-aedd-bdf4635d8030"))
+(wire (pts (xy 193.04 29.21) (xy 198.12 29.21)) (stroke (width 0) (type default)) (uuid "22ad5124-1051-55d0-8e4e-e7e24c9dfa63"))
+(wire (pts (xy 193.04 31.75) (xy 198.12 31.75)) (stroke (width 0) (type default)) (uuid "6d1ccf66-fa60-55f0-b735-efecac791392"))
+(wire (pts (xy 193.04 34.29) (xy 198.12 34.29)) (stroke (width 0) (type default)) (uuid "8a956f9f-7ca7-595b-8340-99368243060e"))
+(wire (pts (xy 193.04 72.39) (xy 198.12 72.39)) (stroke (width 0) (type default)) (uuid "6b9517a6-29db-5dfc-a794-36e5d59ccdb5"))
+(wire (pts (xy 193.04 77.47) (xy 198.12 77.47)) (stroke (width 0) (type default)) (uuid "9b749f02-7d8b-5798-81f9-9d12fc20ac02"))
+(wire (pts (xy 193.04 80.01) (xy 198.12 80.01)) (stroke (width 0) (type default)) (uuid "f18f0f9f-1849-534f-9e29-98b3a2b2e344")))

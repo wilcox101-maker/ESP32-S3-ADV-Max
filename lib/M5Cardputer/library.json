@@ -1,0 +1,1 @@
+{"name":"M5Cardputer","version":"1.1.1+advmax","description":"M5Stack M5Cardputer 1.1.1 (MIT), changed to run on the ADV Max","license":"MIT","dependencies":[{"name":"AdvMax"}]}

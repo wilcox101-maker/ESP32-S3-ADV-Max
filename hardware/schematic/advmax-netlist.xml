@@ -1,0 +1,1441 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>advmax.kicad_sch</source>
+    <date>2026-12-28T19:21:18+0000</date>
+    <tool>Eeschema 8.0.9-8.0.9-0~ubuntu24.04.1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>ADV Max</title>
+        <company>ADV Max</company>
+        <rev>1</rev>
+        <date>2026-12-28</date>
+        <source>advmax.kicad_sch</source>
+        <comment number="1" value="Desk design: checked against datasheets and source code, not yet on hardware"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/ESP32-S3 in the screw terminal breakout/" tstamps="/e417aa8f-c222-5bcd-b3b7-217bd2d3aba6/">
+      <title_block>
+        <title>ESP32-S3 in the screw terminal breakout</title>
+        <company>ADV Max</company>
+        <rev>1</rev>
+        <date>2026-12-28</date>
+        <source>mcu.kicad_sch</source>
+        <comment number="1" value="Desk design: checked against datasheets and source code, not yet on hardware"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/LAFVIN board: what sits behind the rear sockets/" tstamps="/a689ca4b-82cd-59ce-82ea-fd247917e67b/">
+      <title_block>
+        <title>LAFVIN board: what sits behind the rear sockets</title>
+        <company>ADV Max</company>
+        <rev>1</rev>
+        <date>2026-12-28</date>
+        <source>lafvin.kicad_sch</source>
+        <comment number="1" value="Desk design: checked against datasheets and source code, not yet on hardware"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/Headphones, microphone, motion and infrared/" tstamps="/3e192c23-8c95-52d4-a264-cdb90377aff9/">
+      <title_block>
+        <title>Headphones, microphone, motion and infrared</title>
+        <company>ADV Max</company>
+        <rev>1</rev>
+        <date>2026-12-28</date>
+        <source>addons.kicad_sch</source>
+        <comment number="1" value="Desk design: checked against datasheets and source code, not yet on hardware"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/Battery, charger and power switch/" tstamps="/17d40f8b-8a83-5c5b-911a-e5a912c83d79/">
+      <title_block>
+        <title>Battery, charger and power switch</title>
+        <company>ADV Max</company>
+        <rev>1</rev>
+        <date>2026-12-28</date>
+        <source>power.kicad_sch</source>
+        <comment number="1" value="Desk design: checked against datasheets and source code, not yet on hardware"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="6" name="/Expansion bay, beside the screen/" tstamps="/ecef7f1c-2168-54b5-b164-15dda932df0d/">
+      <title_block>
+        <title>Expansion bay, beside the screen</title>
+        <company>ADV Max</company>
+        <rev>1</rev>
+        <date>2026-12-28</date>
+        <source>bay.kicad_sch</source>
+        <comment number="1" value="Desk design: checked against datasheets and source code, not yet on hardware"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="AE1">
+      <value>2.4 GHz</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="Antenna" description="Antenna"/>
+      <property name="Sheetname" value="ESP32-S3 in the screw terminal breakout"/>
+      <property name="Sheetfile" value="mcu.kicad_sch"/>
+      <property name="ki_keywords" value="antenna"/>
+      <sheetpath names="/ESP32-S3 in the screw terminal breakout/" tstamps="/e417aa8f-c222-5bcd-b3b7-217bd2d3aba6/"/>
+      <tstamps>9cdac65d-7623-5869-b0a6-855b05959551</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>2 x 22 female, 22.86 mm apart (measured from photos)</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="LAFVIN_rear_sockets" description=""/>
+      <property name="Sheetname" value="ESP32-S3 in the screw terminal breakout"/>
+      <property name="Sheetfile" value="mcu.kicad_sch"/>
+      <sheetpath names="/ESP32-S3 in the screw terminal breakout/" tstamps="/e417aa8f-c222-5bcd-b3b7-217bd2d3aba6/"/>
+      <tstamps>cf8bcb1d-9d04-5ae7-a52d-5ccfeeb6764b</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>Tab5 Keyboard, I2C 0x6D, 4.7k pull-ups on board</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="M5Stack_Tab5_Keyboard" description=""/>
+      <property name="Sheetname" value="ESP32-S3 in the screw terminal breakout"/>
+      <property name="Sheetfile" value="mcu.kicad_sch"/>
+      <sheetpath names="/ESP32-S3 in the screw terminal breakout/" tstamps="/e417aa8f-c222-5bcd-b3b7-217bd2d3aba6/"/>
+      <tstamps>66050156-e6c3-5c15-99c4-2d0618242bc4</tstamps>
+    </comp>
+    <comp ref="J3">
+      <value>CardKB v1.1, I2C 0x5F (power it from 3V3)</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="M5Stack_CardKB_v1.1" description=""/>
+      <property name="Sheetname" value="ESP32-S3 in the screw terminal breakout"/>
+      <property name="Sheetfile" value="mcu.kicad_sch"/>
+      <sheetpath names="/ESP32-S3 in the screw terminal breakout/" tstamps="/e417aa8f-c222-5bcd-b3b7-217bd2d3aba6/"/>
+      <tstamps>39613d52-f06b-56e7-bce9-f8d756d542d9</tstamps>
+    </comp>
+    <comp ref="J11">
+      <value>IPEX socket on the module, if fitted</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="IPEX_antenna_socket" description=""/>
+      <property name="Sheetname" value="ESP32-S3 in the screw terminal breakout"/>
+      <property name="Sheetfile" value="mcu.kicad_sch"/>
+      <sheetpath names="/ESP32-S3 in the screw terminal breakout/" tstamps="/e417aa8f-c222-5bcd-b3b7-217bd2d3aba6/"/>
+      <tstamps>cfbe0016-1e3d-5e12-a24d-a78991cc0624</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>ESP32-S3 N16R8 (DevKitC-1 layout)</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="ESP32-S3_N16R8_board" description=""/>
+      <property name="Sheetname" value="ESP32-S3 in the screw terminal breakout"/>
+      <property name="Sheetfile" value="mcu.kicad_sch"/>
+      <sheetpath names="/ESP32-S3 in the screw terminal breakout/" tstamps="/e417aa8f-c222-5bcd-b3b7-217bd2d3aba6/"/>
+      <tstamps>bd7f3eca-a2b5-50ae-a5d9-a744b3136c3a</tstamps>
+    </comp>
+    <comp ref="DS1">
+      <value>2.4 in TFT, ST7789, in J7</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="TFT_2.4in_ST7789_320x240" description=""/>
+      <property name="Sheetname" value="LAFVIN board: what sits behind the rear sockets"/>
+      <property name="Sheetfile" value="lafvin.kicad_sch"/>
+      <sheetpath names="/LAFVIN board: what sits behind the rear sockets/" tstamps="/a689ca4b-82cd-59ce-82ea-fd247917e67b/"/>
+      <tstamps>7590474a-2082-5dee-8f06-ff937c012aaa</tstamps>
+    </comp>
+    <comp ref="J7">
+      <value>8-hole socket, DISPLAY</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="Socket_screen_1x8" description=""/>
+      <property name="Sheetname" value="LAFVIN board: what sits behind the rear sockets"/>
+      <property name="Sheetfile" value="lafvin.kicad_sch"/>
+      <sheetpath names="/LAFVIN board: what sits behind the rear sockets/" tstamps="/a689ca4b-82cd-59ce-82ea-fd247917e67b/"/>
+      <tstamps>dae326eb-69a1-520a-be4a-a27a192ed59d</tstamps>
+    </comp>
+    <comp ref="J8">
+      <value>7-hole socket, Amplifier Module</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="Socket_amplifier_1x7" description=""/>
+      <property name="Sheetname" value="LAFVIN board: what sits behind the rear sockets"/>
+      <property name="Sheetfile" value="lafvin.kicad_sch"/>
+      <sheetpath names="/LAFVIN board: what sits behind the rear sockets/" tstamps="/a689ca4b-82cd-59ce-82ea-fd247917e67b/"/>
+      <tstamps>807aa072-6d1a-5334-a161-ec2fdab1cd26</tstamps>
+    </comp>
+    <comp ref="J9">
+      <value>8-hole socket, TFCard Module</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="Socket_TFCard_1x8" description=""/>
+      <property name="Sheetname" value="LAFVIN board: what sits behind the rear sockets"/>
+      <property name="Sheetfile" value="lafvin.kicad_sch"/>
+      <sheetpath names="/LAFVIN board: what sits behind the rear sockets/" tstamps="/a689ca4b-82cd-59ce-82ea-fd247917e67b/"/>
+      <tstamps>b22500d3-fdea-5d2d-bf82-19665de06553</tstamps>
+    </comp>
+    <comp ref="J10">
+      <value>White 2-pin plug on U2</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="Speaker_plug_1x2" description=""/>
+      <property name="Sheetname" value="LAFVIN board: what sits behind the rear sockets"/>
+      <property name="Sheetfile" value="lafvin.kicad_sch"/>
+      <sheetpath names="/LAFVIN board: what sits behind the rear sockets/" tstamps="/a689ca4b-82cd-59ce-82ea-fd247917e67b/"/>
+      <tstamps>1c88e095-b2ee-50ee-9e6d-4b2baccff54b</tstamps>
+    </comp>
+    <comp ref="LS1">
+      <value>Speaker, glued on the back</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="Speaker" description="Speaker"/>
+      <property name="Sheetname" value="LAFVIN board: what sits behind the rear sockets"/>
+      <property name="Sheetfile" value="lafvin.kicad_sch"/>
+      <property name="ki_keywords" value="speaker sound"/>
+      <sheetpath names="/LAFVIN board: what sits behind the rear sockets/" tstamps="/a689ca4b-82cd-59ce-82ea-fd247917e67b/"/>
+      <tstamps>250d0534-ddb5-5a01-bbc1-ec1da252ad22</tstamps>
+    </comp>
+    <comp ref="SW1">
+      <value>MENU button, used as RESET</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Sheetname" value="LAFVIN board: what sits behind the rear sockets"/>
+      <property name="Sheetfile" value="lafvin.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/LAFVIN board: what sits behind the rear sockets/" tstamps="/a689ca4b-82cd-59ce-82ea-fd247917e67b/"/>
+      <tstamps>262bc619-8c35-59aa-be31-9187df4eb51e</tstamps>
+    </comp>
+    <comp ref="SW2">
+      <value>OPTION button, used as GO</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Sheetname" value="LAFVIN board: what sits behind the rear sockets"/>
+      <property name="Sheetfile" value="lafvin.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/LAFVIN board: what sits behind the rear sockets/" tstamps="/a689ca4b-82cd-59ce-82ea-fd247917e67b/"/>
+      <tstamps>1e720b7a-ccc2-5880-8b05-925637723abe</tstamps>
+    </comp>
+    <comp ref="U2">
+      <value>MAX98357A amplifier, in J8</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="MAX98357A_module" description=""/>
+      <property name="Sheetname" value="LAFVIN board: what sits behind the rear sockets"/>
+      <property name="Sheetfile" value="lafvin.kicad_sch"/>
+      <sheetpath names="/LAFVIN board: what sits behind the rear sockets/" tstamps="/a689ca4b-82cd-59ce-82ea-fd247917e67b/"/>
+      <tstamps>33eb4801-3376-5fa3-b4cc-745df40fe5b0</tstamps>
+    </comp>
+    <comp ref="U3">
+      <value>microSD reader, in J9</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="microSD_module" description=""/>
+      <property name="Sheetname" value="LAFVIN board: what sits behind the rear sockets"/>
+      <property name="Sheetfile" value="lafvin.kicad_sch"/>
+      <sheetpath names="/LAFVIN board: what sits behind the rear sockets/" tstamps="/a689ca4b-82cd-59ce-82ea-fd247917e67b/"/>
+      <tstamps>89a320d9-fd5d-5d2b-88fb-3a51f5f8b3c3</tstamps>
+    </comp>
+    <comp ref="J6">
+      <value>3.5 mm TRRS, PJ-342 (CTIA)</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="AudioJack4" description="Audio Jack, 4 Poles (TRRS)"/>
+      <property name="Sheetname" value="Headphones, microphone, motion and infrared"/>
+      <property name="Sheetfile" value="addons.kicad_sch"/>
+      <property name="ki_keywords" value="audio jack receptacle stereo headphones TRRS connector"/>
+      <property name="ki_fp_filters" value="Jack*"/>
+      <sheetpath names="/Headphones, microphone, motion and infrared/" tstamps="/3e192c23-8c95-52d4-a264-cdb90377aff9/"/>
+      <tstamps>f2032f87-9739-5fad-b893-760d02811267</tstamps>
+    </comp>
+    <comp ref="U4">
+      <value>M5Stack Atomic Audio-3.5 Base (A166): ES8311 0x18, I/O chip 0x43</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="M5Stack_Atomic_Audio-3.5_Base" description=""/>
+      <property name="Sheetname" value="Headphones, microphone, motion and infrared"/>
+      <property name="Sheetfile" value="addons.kicad_sch"/>
+      <sheetpath names="/Headphones, microphone, motion and infrared/" tstamps="/3e192c23-8c95-52d4-a264-cdb90377aff9/"/>
+      <tstamps>2c472e4e-cf77-5d9e-a7ee-82170371df6b</tstamps>
+    </comp>
+    <comp ref="U5">
+      <value>BMI270, I2C 0x68 or 0x69</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="BMI270_module" description=""/>
+      <property name="Sheetname" value="Headphones, microphone, motion and infrared"/>
+      <property name="Sheetfile" value="addons.kicad_sch"/>
+      <sheetpath names="/Headphones, microphone, motion and infrared/" tstamps="/3e192c23-8c95-52d4-a264-cdb90377aff9/"/>
+      <tstamps>206b7bf1-4eb2-51b1-ab73-f8f562a712fd</tstamps>
+    </comp>
+    <comp ref="U6">
+      <value>Seeed Grove Infrared Emitter v1.1</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="Grove_Infrared_Emitter" description=""/>
+      <property name="Sheetname" value="Headphones, microphone, motion and infrared"/>
+      <property name="Sheetfile" value="addons.kicad_sch"/>
+      <sheetpath names="/Headphones, microphone, motion and infrared/" tstamps="/3e192c23-8c95-52d4-a264-cdb90377aff9/"/>
+      <tstamps>a2f95da6-e4bd-504c-a827-d28078c5d7c0</tstamps>
+    </comp>
+    <comp ref="C1">
+      <value>100nF</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Battery, charger and power switch"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Battery, charger and power switch/" tstamps="/17d40f8b-8a83-5c5b-911a-e5a912c83d79/"/>
+      <tstamps>fc5e2d3e-bae9-55da-bd6d-1bf41b2b932f</tstamps>
+    </comp>
+    <comp ref="D2">
+      <value>1N5817</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="D_Schottky" description="Schottky diode"/>
+      <property name="Sheetname" value="Battery, charger and power switch"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/Battery, charger and power switch/" tstamps="/17d40f8b-8a83-5c5b-911a-e5a912c83d79/"/>
+      <tstamps>43e08cc5-6e27-5443-85ba-460937de8078</tstamps>
+    </comp>
+    <comp ref="R4">
+      <value>100k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Battery, charger and power switch"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Battery, charger and power switch/" tstamps="/17d40f8b-8a83-5c5b-911a-e5a912c83d79/"/>
+      <tstamps>36c66a38-5d90-5ba4-b94c-68da7be0f64f</tstamps>
+    </comp>
+    <comp ref="R5">
+      <value>100k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Battery, charger and power switch"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Battery, charger and power switch/" tstamps="/17d40f8b-8a83-5c5b-911a-e5a912c83d79/"/>
+      <tstamps>861742ab-7616-5d07-8a40-ee60332c4884</tstamps>
+    </comp>
+    <comp ref="U7">
+      <value>NULLLAB PM11: 1200 mAh LiPo, charger, 5 V supply, switch</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="NULLLAB_PM11" description=""/>
+      <property name="Sheetname" value="Battery, charger and power switch"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/Battery, charger and power switch/" tstamps="/17d40f8b-8a83-5c5b-911a-e5a912c83d79/"/>
+      <tstamps>282398e1-b0a6-54ab-81db-2dbf87f1ea13</tstamps>
+    </comp>
+    <comp ref="J4">
+      <value>2 x 7 socket, 2.54 mm</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="ADV_EXT_2x7" description=""/>
+      <property name="Sheetname" value="Expansion bay, beside the screen"/>
+      <property name="Sheetfile" value="bay.kicad_sch"/>
+      <sheetpath names="/Expansion bay, beside the screen/" tstamps="/ecef7f1c-2168-54b5-b164-15dda932df0d/"/>
+      <tstamps>aa13700f-985b-5efe-9bcf-45e7c7c54bcc</tstamps>
+    </comp>
+    <comp ref="J5">
+      <value>Grove port, G1 and G2</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="Grove_port_G1_G2" description=""/>
+      <property name="Sheetname" value="Expansion bay, beside the screen"/>
+      <property name="Sheetfile" value="bay.kicad_sch"/>
+      <sheetpath names="/Expansion bay, beside the screen/" tstamps="/ecef7f1c-2168-54b5-b164-15dda932df0d/"/>
+      <tstamps>2f88d926-1ea8-5d84-8cb0-4119cd0e03ad</tstamps>
+    </comp>
+    <comp ref="J12">
+      <value>Grove port, I2C</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="Grove_port_I2C" description=""/>
+      <property name="Sheetname" value="Expansion bay, beside the screen"/>
+      <property name="Sheetfile" value="bay.kicad_sch"/>
+      <sheetpath names="/Expansion bay, beside the screen/" tstamps="/ecef7f1c-2168-54b5-b164-15dda932df0d/"/>
+      <tstamps>7648c1bc-a770-58cb-83da-e5b90d782ff2</tstamps>
+    </comp>
+    <comp ref="J13">
+      <value>Grove port, I2C</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="advmax" part="Grove_port_I2C" description=""/>
+      <property name="Sheetname" value="Expansion bay, beside the screen"/>
+      <property name="Sheetfile" value="bay.kicad_sch"/>
+      <sheetpath names="/Expansion bay, beside the screen/" tstamps="/ecef7f1c-2168-54b5-b164-15dda932df0d/"/>
+      <tstamps>37d67484-be83-5446-9653-e6bf70e728b3</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="advmax" part="ADV_EXT_2x7">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ADV_EXT_2x7</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RESET" type="passive"/>
+        <pin num="2" name="5VIN" type="passive"/>
+        <pin num="3" name="INT" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="BUSY" type="passive"/>
+        <pin num="6" name="5VOUT" type="passive"/>
+        <pin num="7" name="SCK" type="passive"/>
+        <pin num="8" name="SDA" type="passive"/>
+        <pin num="9" name="MOSI" type="passive"/>
+        <pin num="10" name="SCL" type="passive"/>
+        <pin num="11" name="MISO" type="passive"/>
+        <pin num="12" name="UART_TX" type="passive"/>
+        <pin num="13" name="CS" type="passive"/>
+        <pin num="14" name="UART_RX" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="Antenna">
+      <description>Antenna</description>
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">AE</field>
+        <field name="Value">Antenna</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Antenna</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="AudioJack4">
+      <description>Audio Jack, 4 Poles (TRRS)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Jack*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">AudioJack4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Audio Jack, 4 Poles (TRRS)</field>
+      </fields>
+      <pins>
+        <pin num="R1" name="" type="passive"/>
+        <pin num="R2" name="" type="passive"/>
+        <pin num="S" name="" type="passive"/>
+        <pin num="T" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="BMI270_module">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BMI270_module</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VCC" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="SCL" type="input"/>
+        <pin num="4" name="SDA" type="bidirectional"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="C">
+      <description>Unpolarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="D_Schottky">
+      <description>Schottky diode</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Schottky</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="ESP32-S3_N16R8_board">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ESP32-S3_N16R8_board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="L1" name="3V3" type="power_out"/>
+        <pin num="L2" name="3V3" type="passive"/>
+        <pin num="L3" name="RST" type="input"/>
+        <pin num="L4" name="G4" type="bidirectional"/>
+        <pin num="L5" name="G5" type="bidirectional"/>
+        <pin num="L6" name="G6" type="bidirectional"/>
+        <pin num="L7" name="G7" type="bidirectional"/>
+        <pin num="L8" name="G15" type="bidirectional"/>
+        <pin num="L9" name="G16" type="bidirectional"/>
+        <pin num="L10" name="G17" type="bidirectional"/>
+        <pin num="L11" name="G18" type="bidirectional"/>
+        <pin num="L12" name="G8" type="bidirectional"/>
+        <pin num="L13" name="G3" type="bidirectional"/>
+        <pin num="L14" name="G46" type="bidirectional"/>
+        <pin num="L15" name="G9" type="bidirectional"/>
+        <pin num="L16" name="G10" type="bidirectional"/>
+        <pin num="L17" name="G11" type="bidirectional"/>
+        <pin num="L18" name="G12" type="bidirectional"/>
+        <pin num="L19" name="G13" type="bidirectional"/>
+        <pin num="L20" name="G14" type="bidirectional"/>
+        <pin num="L21" name="5V" type="passive"/>
+        <pin num="L22" name="GND" type="passive"/>
+        <pin num="R1" name="GND" type="passive"/>
+        <pin num="R2" name="43/TX" type="bidirectional"/>
+        <pin num="R3" name="44/RX" type="bidirectional"/>
+        <pin num="R4" name="G1" type="bidirectional"/>
+        <pin num="R5" name="G2" type="bidirectional"/>
+        <pin num="R6" name="G42" type="bidirectional"/>
+        <pin num="R7" name="G41" type="bidirectional"/>
+        <pin num="R8" name="G40" type="bidirectional"/>
+        <pin num="R9" name="G39" type="bidirectional"/>
+        <pin num="R10" name="G38" type="bidirectional"/>
+        <pin num="R11" name="G37" type="bidirectional"/>
+        <pin num="R12" name="G36" type="bidirectional"/>
+        <pin num="R13" name="G35" type="bidirectional"/>
+        <pin num="R14" name="G0" type="bidirectional"/>
+        <pin num="R15" name="G45" type="bidirectional"/>
+        <pin num="R16" name="G48" type="bidirectional"/>
+        <pin num="R17" name="G47" type="bidirectional"/>
+        <pin num="R18" name="G21" type="bidirectional"/>
+        <pin num="R19" name="G20" type="bidirectional"/>
+        <pin num="R20" name="G19" type="bidirectional"/>
+        <pin num="R21" name="GND" type="passive"/>
+        <pin num="R22" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="Grove_Infrared_Emitter">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Grove_Infrared_Emitter</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SIG/yellow" type="input"/>
+        <pin num="2" name="NC/white" type="no_connect"/>
+        <pin num="3" name="VCC/red" type="power_in"/>
+        <pin num="4" name="GND/black" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="Grove_port_G1_G2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Grove_port_G1_G2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="5V" type="passive"/>
+        <pin num="3" name="G2/yellow" type="passive"/>
+        <pin num="4" name="G1/white" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="Grove_port_I2C">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Grove_port_I2C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND/black" type="passive"/>
+        <pin num="2" name="5V/red" type="passive"/>
+        <pin num="3" name="SDA/yellow" type="passive"/>
+        <pin num="4" name="SCL/white" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="IPEX_antenna_socket">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IPEX_antenna_socket</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RF" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="LAFVIN_rear_sockets">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LAFVIN_rear_sockets</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="L1" name="3V3" type="passive"/>
+        <pin num="L2" name="3V3" type="passive"/>
+        <pin num="L3" name="RST" type="passive"/>
+        <pin num="L4" name="4" type="passive"/>
+        <pin num="L5" name="5" type="passive"/>
+        <pin num="L6" name="6" type="passive"/>
+        <pin num="L7" name="7" type="passive"/>
+        <pin num="L8" name="15" type="passive"/>
+        <pin num="L9" name="16" type="passive"/>
+        <pin num="L10" name="17" type="passive"/>
+        <pin num="L11" name="18" type="passive"/>
+        <pin num="L12" name="8" type="passive"/>
+        <pin num="L13" name="3" type="passive"/>
+        <pin num="L14" name="46" type="passive"/>
+        <pin num="L15" name="9" type="passive"/>
+        <pin num="L16" name="10" type="passive"/>
+        <pin num="L17" name="11" type="passive"/>
+        <pin num="L18" name="12" type="passive"/>
+        <pin num="L19" name="13" type="passive"/>
+        <pin num="L20" name="14" type="passive"/>
+        <pin num="L21" name="5V" type="passive"/>
+        <pin num="L22" name="GND" type="passive"/>
+        <pin num="R1" name="GND" type="passive"/>
+        <pin num="R2" name="TX" type="passive"/>
+        <pin num="R3" name="RX" type="passive"/>
+        <pin num="R4" name="1" type="passive"/>
+        <pin num="R5" name="2" type="passive"/>
+        <pin num="R6" name="42" type="passive"/>
+        <pin num="R7" name="41" type="passive"/>
+        <pin num="R8" name="40" type="passive"/>
+        <pin num="R9" name="39" type="passive"/>
+        <pin num="R10" name="38" type="passive"/>
+        <pin num="R11" name="37" type="passive"/>
+        <pin num="R12" name="36" type="passive"/>
+        <pin num="R13" name="35" type="passive"/>
+        <pin num="R14" name="0" type="passive"/>
+        <pin num="R15" name="45" type="passive"/>
+        <pin num="R16" name="48" type="passive"/>
+        <pin num="R17" name="47" type="passive"/>
+        <pin num="R18" name="21" type="passive"/>
+        <pin num="R19" name="20" type="passive"/>
+        <pin num="R20" name="19" type="passive"/>
+        <pin num="R21" name="GND" type="passive"/>
+        <pin num="R22" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="M5Stack_Atomic_Audio-3.5_Base">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">M5Stack_Atomic_Audio-3.5_Base</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="3V3" type="no_connect"/>
+        <pin num="2" name="SCL" type="bidirectional"/>
+        <pin num="3" name="DSIN/sound" type="input"/>
+        <pin num="4" name="SDA" type="bidirectional"/>
+        <pin num="5" name="LRCK" type="input"/>
+        <pin num="6" name="5V" type="power_in"/>
+        <pin num="7" name="AOUT/mic" type="output"/>
+        <pin num="8" name="GND" type="power_in"/>
+        <pin num="9" name="SCLK" type="input"/>
+        <pin num="HP" name="HP_OUT" type="output"/>
+        <pin num="MIC" name="HP_MIC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="M5Stack_CardKB_v1.1">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">M5Stack_CardKB_v1.1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND/black" type="power_in"/>
+        <pin num="2" name="VCC/red" type="power_in"/>
+        <pin num="3" name="SDA/yellow" type="bidirectional"/>
+        <pin num="4" name="SCL/white" type="bidirectional"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="M5Stack_Tab5_Keyboard">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">M5Stack_Tab5_Keyboard</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SYS_VIN" type="no_connect"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="3V3" type="power_in"/>
+        <pin num="6" name="EXT5V" type="no_connect"/>
+        <pin num="7" name="SCL" type="bidirectional"/>
+        <pin num="8" name="SDA" type="bidirectional"/>
+        <pin num="9" name="INT" type="output"/>
+        <pin num="10" name="G9" type="no_connect"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="MAX98357A_module">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">MAX98357A_module</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VCC" type="power_in"/>
+        <pin num="2" name="SD" type="passive"/>
+        <pin num="3" name="DIN" type="input"/>
+        <pin num="4" name="GAIN" type="passive"/>
+        <pin num="5" name="BCLK" type="input"/>
+        <pin num="6" name="LRC" type="input"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="SPK+" name="SPK+" type="output"/>
+        <pin num="SPK-" name="SPK-" type="output"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="NULLLAB_PM11">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">NULLLAB_PM11</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="3V3" name="3V3" type="power_out"/>
+        <pin num="5V" name="5V" type="power_out"/>
+        <pin num="GND" name="GND" type="power_in"/>
+        <pin num="VBAT" name="VBAT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="R">
+      <description>Resistor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="SW_Push">
+      <description>Push button switch, generic, two pins</description>
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_Push</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="Socket_TFCard_1x8">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Socket_TFCard_1x8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VCC" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="DO2" type="passive"/>
+        <pin num="4" name="CS" type="passive"/>
+        <pin num="5" name="CLK" type="passive"/>
+        <pin num="6" name="MOSI" type="passive"/>
+        <pin num="7" name="MISO" type="passive"/>
+        <pin num="8" name="DO1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="Socket_amplifier_1x7">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Socket_amplifier_1x7</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VCC" type="passive"/>
+        <pin num="2" name="SD" type="passive"/>
+        <pin num="3" name="DIN" type="passive"/>
+        <pin num="4" name="GAIN" type="passive"/>
+        <pin num="5" name="BCLK" type="passive"/>
+        <pin num="6" name="LRC" type="passive"/>
+        <pin num="7" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="Socket_screen_1x8">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Socket_screen_1x8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="VCC" type="passive"/>
+        <pin num="3" name="DC" type="passive"/>
+        <pin num="4" name="CS" type="passive"/>
+        <pin num="5" name="CLK" type="passive"/>
+        <pin num="6" name="SDA" type="passive"/>
+        <pin num="7" name="RES" type="passive"/>
+        <pin num="8" name="BLK" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="Speaker">
+      <description>Speaker</description>
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">LS</field>
+        <field name="Value">Speaker</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Speaker</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="input"/>
+        <pin num="2" name="2" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="Speaker_plug_1x2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Speaker_plug_1x2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+/red" type="passive"/>
+        <pin num="2" name="-/black" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="TFT_2.4in_ST7789_320x240">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TFT_2.4in_ST7789_320x240</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="VCC" type="power_in"/>
+        <pin num="3" name="DC" type="input"/>
+        <pin num="4" name="CS" type="input"/>
+        <pin num="5" name="CLK" type="input"/>
+        <pin num="6" name="SDA" type="input"/>
+        <pin num="7" name="RES" type="input"/>
+        <pin num="8" name="BLK" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="advmax" part="microSD_module">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">microSD_module</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="CLK" name="CLK" type="input"/>
+        <pin num="CS" name="CS" type="input"/>
+        <pin num="DO1" name="DO1" type="passive"/>
+        <pin num="DO2" name="DO2" type="passive"/>
+        <pin num="GND" name="GND" type="power_in"/>
+        <pin num="MISO" name="MISO" type="tri_state"/>
+        <pin num="MOSI" name="MOSI" type="input"/>
+        <pin num="VCC" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="advmax">
+      <uri>advmax.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3V3">
+      <node ref="J1" pin="L1" pinfunction="3V3" pintype="passive"/>
+      <node ref="J2" pin="5" pinfunction="3V3" pintype="power_in"/>
+      <node ref="J3" pin="2" pinfunction="VCC/red" pintype="power_in"/>
+      <node ref="J9" pin="1" pinfunction="VCC" pintype="passive"/>
+      <node ref="U1" pin="L1" pinfunction="3V3" pintype="power_out"/>
+      <node ref="U1" pin="L2" pinfunction="3V3" pintype="passive"/>
+      <node ref="U3" pin="VCC" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U5" pin="1" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U6" pin="3" pinfunction="VCC/red" pintype="power_in"/>
+    </net>
+    <net code="2" name="+5V">
+      <node ref="D2" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="DS1" pin="2" pinfunction="VCC" pintype="power_in"/>
+      <node ref="J1" pin="L21" pinfunction="5V" pintype="passive"/>
+      <node ref="J12" pin="2" pinfunction="5V/red" pintype="passive"/>
+      <node ref="J13" pin="2" pinfunction="5V/red" pintype="passive"/>
+      <node ref="J4" pin="6" pinfunction="5VOUT" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="5V" pintype="passive"/>
+      <node ref="J7" pin="2" pinfunction="VCC" pintype="passive"/>
+      <node ref="J8" pin="1" pinfunction="VCC" pintype="passive"/>
+      <node ref="J8" pin="2" pinfunction="SD" pintype="passive"/>
+      <node ref="U1" pin="L21" pinfunction="5V" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U2" pin="2" pinfunction="SD" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="5V" pintype="power_in"/>
+    </net>
+    <net code="3" name="BTN_GO">
+      <node ref="J1" pin="L4" pinfunction="4" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="R14" pinfunction="G0" pintype="bidirectional"/>
+    </net>
+    <net code="4" name="BTN_RST">
+      <node ref="J1" pin="L5" pinfunction="5" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="L3" pinfunction="RST" pintype="input"/>
+    </net>
+    <net code="5" name="EXT_BUSY">
+      <node ref="J4" pin="5" pinfunction="BUSY" pintype="passive"/>
+      <node ref="U1" pin="L6" pinfunction="G6" pintype="bidirectional"/>
+    </net>
+    <net code="6" name="EXT_CS">
+      <node ref="J4" pin="13" pinfunction="CS" pintype="passive"/>
+      <node ref="U1" pin="L5" pinfunction="G5" pintype="bidirectional"/>
+    </net>
+    <net code="7" name="EXT_INT">
+      <node ref="J4" pin="3" pinfunction="INT" pintype="passive"/>
+      <node ref="U1" pin="L4" pinfunction="G4" pintype="bidirectional"/>
+    </net>
+    <net code="8" name="EXT_RST">
+      <node ref="J4" pin="1" pinfunction="RESET" pintype="passive"/>
+      <node ref="U1" pin="L13" pinfunction="G3" pintype="bidirectional"/>
+    </net>
+    <net code="9" name="EXT_RX">
+      <node ref="J4" pin="14" pinfunction="UART_RX" pintype="passive"/>
+      <node ref="U1" pin="L8" pinfunction="G15" pintype="bidirectional"/>
+    </net>
+    <net code="10" name="EXT_TX">
+      <node ref="J4" pin="12" pinfunction="UART_TX" pintype="passive"/>
+      <node ref="U1" pin="L19" pinfunction="G13" pintype="bidirectional"/>
+    </net>
+    <net code="11" name="GND">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="DS1" pin="1" pinfunction="GND" pintype="power_in"/>
+      <node ref="J1" pin="L22" pinfunction="GND" pintype="passive"/>
+      <node ref="J11" pin="2" pinfunction="GND" pintype="passive"/>
+      <node ref="J12" pin="1" pinfunction="GND/black" pintype="passive"/>
+      <node ref="J13" pin="1" pinfunction="GND/black" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="J2" pin="3" pinfunction="GND" pintype="power_in"/>
+      <node ref="J2" pin="4" pinfunction="GND" pintype="power_in"/>
+      <node ref="J3" pin="1" pinfunction="GND/black" pintype="power_in"/>
+      <node ref="J4" pin="4" pinfunction="GND" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="GND" pintype="passive"/>
+      <node ref="J6" pin="R2" pintype="passive"/>
+      <node ref="J7" pin="1" pinfunction="GND" pintype="passive"/>
+      <node ref="J8" pin="7" pinfunction="GND" pintype="passive"/>
+      <node ref="J9" pin="2" pinfunction="GND" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="SW2" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U1" pin="L22" pinfunction="GND" pintype="passive"/>
+      <node ref="U1" pin="R1" pinfunction="GND" pintype="passive"/>
+      <node ref="U1" pin="R21" pinfunction="GND" pintype="passive"/>
+      <node ref="U1" pin="R22" pinfunction="GND" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="GND" pintype="power_in"/>
+      <node ref="U3" pin="GND" pinfunction="GND" pintype="power_in"/>
+      <node ref="U4" pin="8" pinfunction="GND" pintype="power_in"/>
+      <node ref="U5" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U6" pin="4" pinfunction="GND/black" pintype="power_in"/>
+      <node ref="U7" pin="GND" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="12" name="GROVE_G1">
+      <node ref="J5" pin="4" pinfunction="G1/white" pintype="passive"/>
+      <node ref="U1" pin="R4" pinfunction="G1" pintype="bidirectional"/>
+    </net>
+    <net code="13" name="GROVE_G2">
+      <node ref="J5" pin="3" pinfunction="G2/yellow" pintype="passive"/>
+      <node ref="U1" pin="R5" pinfunction="G2" pintype="bidirectional"/>
+    </net>
+    <net code="14" name="HP_MIC">
+      <node ref="J6" pin="S" pintype="passive"/>
+      <node ref="U4" pin="MIC" pinfunction="HP_MIC" pintype="passive"/>
+    </net>
+    <net code="15" name="HP_OUT">
+      <node ref="J6" pin="R1" pintype="passive"/>
+      <node ref="J6" pin="T" pintype="passive"/>
+      <node ref="U4" pin="HP" pinfunction="HP_OUT" pintype="output"/>
+    </net>
+    <net code="16" name="I2C_SCL">
+      <node ref="J12" pin="4" pinfunction="SCL/white" pintype="passive"/>
+      <node ref="J13" pin="4" pinfunction="SCL/white" pintype="passive"/>
+      <node ref="J2" pin="7" pinfunction="SCL" pintype="bidirectional"/>
+      <node ref="J3" pin="4" pinfunction="SCL/white" pintype="bidirectional"/>
+      <node ref="J4" pin="10" pinfunction="SCL" pintype="passive"/>
+      <node ref="U1" pin="L15" pinfunction="G9" pintype="bidirectional"/>
+      <node ref="U4" pin="2" pinfunction="SCL" pintype="bidirectional"/>
+      <node ref="U5" pin="3" pinfunction="SCL" pintype="input"/>
+    </net>
+    <net code="17" name="I2C_SDA">
+      <node ref="J12" pin="3" pinfunction="SDA/yellow" pintype="passive"/>
+      <node ref="J13" pin="3" pinfunction="SDA/yellow" pintype="passive"/>
+      <node ref="J2" pin="8" pinfunction="SDA" pintype="bidirectional"/>
+      <node ref="J3" pin="3" pinfunction="SDA/yellow" pintype="bidirectional"/>
+      <node ref="J4" pin="8" pinfunction="SDA" pintype="passive"/>
+      <node ref="U1" pin="L12" pinfunction="G8" pintype="bidirectional"/>
+      <node ref="U4" pin="4" pinfunction="SDA" pintype="bidirectional"/>
+      <node ref="U5" pin="4" pinfunction="SDA" pintype="bidirectional"/>
+    </net>
+    <net code="18" name="I2S_BCLK">
+      <node ref="J1" pin="L15" pinfunction="9" pintype="passive"/>
+      <node ref="J8" pin="5" pinfunction="BCLK" pintype="passive"/>
+      <node ref="U1" pin="R7" pinfunction="G41" pintype="bidirectional"/>
+      <node ref="U2" pin="5" pinfunction="BCLK" pintype="input"/>
+      <node ref="U4" pin="9" pinfunction="SCLK" pintype="input"/>
+    </net>
+    <net code="19" name="I2S_DIN">
+      <node ref="U1" pin="L14" pinfunction="G46" pintype="bidirectional"/>
+      <node ref="U4" pin="7" pinfunction="AOUT/mic" pintype="output"/>
+    </net>
+    <net code="20" name="I2S_DOUT">
+      <node ref="J1" pin="L13" pinfunction="3" pintype="passive"/>
+      <node ref="J8" pin="3" pinfunction="DIN" pintype="passive"/>
+      <node ref="U1" pin="R6" pinfunction="G42" pintype="bidirectional"/>
+      <node ref="U2" pin="3" pinfunction="DIN" pintype="input"/>
+      <node ref="U4" pin="3" pinfunction="DSIN/sound" pintype="input"/>
+    </net>
+    <net code="21" name="I2S_WS">
+      <node ref="J1" pin="L16" pinfunction="10" pintype="passive"/>
+      <node ref="J8" pin="6" pinfunction="LRC" pintype="passive"/>
+      <node ref="U1" pin="R2" pinfunction="43/TX" pintype="bidirectional"/>
+      <node ref="U2" pin="6" pinfunction="LRC" pintype="input"/>
+      <node ref="U4" pin="5" pinfunction="LRCK" pintype="input"/>
+    </net>
+    <net code="22" name="IR_TX">
+      <node ref="U1" pin="R18" pinfunction="G21" pintype="bidirectional"/>
+      <node ref="U6" pin="1" pinfunction="SIG/yellow" pintype="input"/>
+    </net>
+    <net code="23" name="KB_INT">
+      <node ref="J2" pin="9" pinfunction="INT" pintype="output"/>
+      <node ref="U1" pin="L17" pinfunction="G11" pintype="bidirectional"/>
+    </net>
+    <net code="24" name="LCD_BL">
+      <node ref="DS1" pin="8" pinfunction="BLK" pintype="input"/>
+      <node ref="J1" pin="L6" pinfunction="6" pintype="passive"/>
+      <node ref="J7" pin="8" pinfunction="BLK" pintype="passive"/>
+      <node ref="U1" pin="R10" pinfunction="G38" pintype="bidirectional"/>
+    </net>
+    <net code="25" name="LCD_CS">
+      <node ref="DS1" pin="4" pinfunction="CS" pintype="input"/>
+      <node ref="J1" pin="L7" pinfunction="7" pintype="passive"/>
+      <node ref="J7" pin="4" pinfunction="CS" pintype="passive"/>
+      <node ref="U1" pin="L7" pinfunction="G7" pintype="bidirectional"/>
+    </net>
+    <net code="26" name="LCD_DC">
+      <node ref="DS1" pin="3" pinfunction="DC" pintype="input"/>
+      <node ref="J1" pin="L8" pinfunction="15" pintype="passive"/>
+      <node ref="J7" pin="3" pinfunction="DC" pintype="passive"/>
+      <node ref="U1" pin="R17" pinfunction="G47" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="LCD_MOSI">
+      <node ref="DS1" pin="6" pinfunction="SDA" pintype="input"/>
+      <node ref="J1" pin="L10" pinfunction="17" pintype="passive"/>
+      <node ref="J7" pin="6" pinfunction="SDA" pintype="passive"/>
+      <node ref="U1" pin="L10" pinfunction="G17" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="LCD_RST">
+      <node ref="DS1" pin="7" pinfunction="RES" pintype="input"/>
+      <node ref="J1" pin="L9" pinfunction="16" pintype="passive"/>
+      <node ref="J7" pin="7" pinfunction="RES" pintype="passive"/>
+      <node ref="U1" pin="L9" pinfunction="G16" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="LCD_SCLK">
+      <node ref="DS1" pin="5" pinfunction="CLK" pintype="input"/>
+      <node ref="J1" pin="L11" pinfunction="18" pintype="passive"/>
+      <node ref="J7" pin="5" pinfunction="CLK" pintype="passive"/>
+      <node ref="U1" pin="L11" pinfunction="G18" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="Net-(AE1-A)">
+      <node ref="AE1" pin="1" pinfunction="A" pintype="input"/>
+      <node ref="J11" pin="1" pinfunction="RF" pintype="passive"/>
+    </net>
+    <net code="31" name="Net-(D2-A)">
+      <node ref="D2" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="U7" pin="5V" pinfunction="5V" pintype="power_out"/>
+    </net>
+    <net code="32" name="Net-(R4-Pad1)">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U7" pin="VBAT" pinfunction="VBAT" pintype="passive"/>
+    </net>
+    <net code="33" name="SD_CLK">
+      <node ref="J1" pin="R5" pinfunction="2" pintype="passive"/>
+      <node ref="J4" pin="7" pinfunction="SCK" pintype="passive"/>
+      <node ref="J9" pin="5" pinfunction="CLK" pintype="passive"/>
+      <node ref="U1" pin="R8" pinfunction="G40" pintype="bidirectional"/>
+      <node ref="U3" pin="CLK" pinfunction="CLK" pintype="input"/>
+    </net>
+    <net code="34" name="SD_CS">
+      <node ref="J1" pin="R4" pinfunction="1" pintype="passive"/>
+      <node ref="J9" pin="4" pinfunction="CS" pintype="passive"/>
+      <node ref="U1" pin="L18" pinfunction="G12" pintype="bidirectional"/>
+      <node ref="U3" pin="CS" pinfunction="CS" pintype="input"/>
+    </net>
+    <net code="35" name="SD_MISO">
+      <node ref="J1" pin="R7" pinfunction="41" pintype="passive"/>
+      <node ref="J4" pin="11" pinfunction="MISO" pintype="passive"/>
+      <node ref="J9" pin="7" pinfunction="MISO" pintype="passive"/>
+      <node ref="U1" pin="R9" pinfunction="G39" pintype="bidirectional"/>
+      <node ref="U3" pin="MISO" pinfunction="MISO" pintype="tri_state"/>
+    </net>
+    <net code="36" name="SD_MOSI">
+      <node ref="J1" pin="R6" pinfunction="42" pintype="passive"/>
+      <node ref="J4" pin="9" pinfunction="MOSI" pintype="passive"/>
+      <node ref="J9" pin="6" pinfunction="MOSI" pintype="passive"/>
+      <node ref="U1" pin="L20" pinfunction="G14" pintype="bidirectional"/>
+      <node ref="U3" pin="MOSI" pinfunction="MOSI" pintype="input"/>
+    </net>
+    <net code="37" name="SPK+">
+      <node ref="J10" pin="1" pinfunction="+/red" pintype="passive"/>
+      <node ref="LS1" pin="1" pinfunction="1" pintype="input"/>
+      <node ref="U2" pin="SPK+" pinfunction="SPK+" pintype="output"/>
+    </net>
+    <net code="38" name="SPK-">
+      <node ref="J10" pin="2" pinfunction="-/black" pintype="passive"/>
+      <node ref="LS1" pin="2" pinfunction="2" pintype="input"/>
+      <node ref="U2" pin="SPK-" pinfunction="SPK-" pintype="output"/>
+    </net>
+    <net code="39" name="VBAT_SENSE">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="L16" pinfunction="G10" pintype="bidirectional"/>
+    </net>
+    <net code="40" name="unconnected-(J1-0-PadR14)">
+      <node ref="J1" pin="R14" pinfunction="0" pintype="passive+no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(J1-3V3-PadL2)">
+      <node ref="J1" pin="L2" pinfunction="3V3" pintype="passive+no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(J1-8-PadL12)">
+      <node ref="J1" pin="L12" pinfunction="8" pintype="passive+no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(J1-11-PadL17)">
+      <node ref="J1" pin="L17" pinfunction="11" pintype="passive+no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(J1-12-PadL18)">
+      <node ref="J1" pin="L18" pinfunction="12" pintype="passive+no_connect"/>
+    </net>
+    <net code="45" name="unconnected-(J1-13-PadL19)">
+      <node ref="J1" pin="L19" pinfunction="13" pintype="passive+no_connect"/>
+    </net>
+    <net code="46" name="unconnected-(J1-14-PadL20)">
+      <node ref="J1" pin="L20" pinfunction="14" pintype="passive+no_connect"/>
+    </net>
+    <net code="47" name="unconnected-(J1-19-PadR20)">
+      <node ref="J1" pin="R20" pinfunction="19" pintype="passive+no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(J1-20-PadR19)">
+      <node ref="J1" pin="R19" pinfunction="20" pintype="passive+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(J1-21-PadR18)">
+      <node ref="J1" pin="R18" pinfunction="21" pintype="passive+no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(J1-35-PadR13)">
+      <node ref="J1" pin="R13" pinfunction="35" pintype="passive+no_connect"/>
+    </net>
+    <net code="51" name="unconnected-(J1-36-PadR12)">
+      <node ref="J1" pin="R12" pinfunction="36" pintype="passive+no_connect"/>
+    </net>
+    <net code="52" name="unconnected-(J1-37-PadR11)">
+      <node ref="J1" pin="R11" pinfunction="37" pintype="passive+no_connect"/>
+    </net>
+    <net code="53" name="unconnected-(J1-38-PadR10)">
+      <node ref="J1" pin="R10" pinfunction="38" pintype="passive+no_connect"/>
+    </net>
+    <net code="54" name="unconnected-(J1-39-PadR9)">
+      <node ref="J1" pin="R9" pinfunction="39" pintype="passive+no_connect"/>
+    </net>
+    <net code="55" name="unconnected-(J1-40-PadR8)">
+      <node ref="J1" pin="R8" pinfunction="40" pintype="passive+no_connect"/>
+    </net>
+    <net code="56" name="unconnected-(J1-45-PadR15)">
+      <node ref="J1" pin="R15" pinfunction="45" pintype="passive+no_connect"/>
+    </net>
+    <net code="57" name="unconnected-(J1-46-PadL14)">
+      <node ref="J1" pin="L14" pinfunction="46" pintype="passive+no_connect"/>
+    </net>
+    <net code="58" name="unconnected-(J1-47-PadR17)">
+      <node ref="J1" pin="R17" pinfunction="47" pintype="passive+no_connect"/>
+    </net>
+    <net code="59" name="unconnected-(J1-48-PadR16)">
+      <node ref="J1" pin="R16" pinfunction="48" pintype="passive+no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(J1-GND-PadR1)">
+      <node ref="J1" pin="R1" pinfunction="GND" pintype="passive+no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(J1-GND-PadR21)">
+      <node ref="J1" pin="R21" pinfunction="GND" pintype="passive+no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(J1-GND-PadR22)">
+      <node ref="J1" pin="R22" pinfunction="GND" pintype="passive+no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(J1-RST-PadL3)">
+      <node ref="J1" pin="L3" pinfunction="RST" pintype="passive+no_connect"/>
+    </net>
+    <net code="64" name="unconnected-(J1-RX-PadR3)">
+      <node ref="J1" pin="R3" pinfunction="RX" pintype="passive+no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(J1-TX-PadR2)">
+      <node ref="J1" pin="R2" pinfunction="TX" pintype="passive+no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(J2-EXT5V-Pad6)">
+      <node ref="J2" pin="6" pinfunction="EXT5V" pintype="no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(J2-G9-Pad10)">
+      <node ref="J2" pin="10" pinfunction="G9" pintype="no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(J2-SYS_VIN-Pad1)">
+      <node ref="J2" pin="1" pinfunction="SYS_VIN" pintype="no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(J4-5VIN-Pad2)">
+      <node ref="J4" pin="2" pinfunction="5VIN" pintype="passive+no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(J8-GAIN-Pad4)">
+      <node ref="J8" pin="4" pinfunction="GAIN" pintype="passive+no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(J9-DO1-Pad8)">
+      <node ref="J9" pin="8" pinfunction="DO1" pintype="passive+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(J9-DO2-Pad3)">
+      <node ref="J9" pin="3" pinfunction="DO2" pintype="passive+no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(U1-44{slash}RX-PadR3)">
+      <node ref="U1" pin="R3" pinfunction="44/RX" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(U1-G19-PadR20)">
+      <node ref="U1" pin="R20" pinfunction="G19" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(U1-G20-PadR19)">
+      <node ref="U1" pin="R19" pinfunction="G20" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(U1-G35-PadR13)">
+      <node ref="U1" pin="R13" pinfunction="G35" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(U1-G36-PadR12)">
+      <node ref="U1" pin="R12" pinfunction="G36" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(U1-G37-PadR11)">
+      <node ref="U1" pin="R11" pinfunction="G37" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(U1-G45-PadR15)">
+      <node ref="U1" pin="R15" pinfunction="G45" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(U1-G48-PadR16)">
+      <node ref="U1" pin="R16" pinfunction="G48" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(U2-GAIN-Pad4)">
+      <node ref="U2" pin="4" pinfunction="GAIN" pintype="passive+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(U3-PadDO1)">
+      <node ref="U3" pin="DO1" pinfunction="DO1" pintype="passive+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(U3-PadDO2)">
+      <node ref="U3" pin="DO2" pinfunction="DO2" pintype="passive+no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(U4-3V3-Pad1)">
+      <node ref="U4" pin="1" pinfunction="3V3" pintype="no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(U6-NC{slash}white-Pad2)">
+      <node ref="U6" pin="2" pinfunction="NC/white" pintype="no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(U7-Pad3V3)">
+      <node ref="U7" pin="3V3" pinfunction="3V3" pintype="power_out+no_connect"/>
+    </net>
+  </nets>
+</export>
