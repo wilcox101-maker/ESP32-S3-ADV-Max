@@ -26,7 +26,7 @@ the kit holds:
 That is the processor, screen, sound and storage of the ADV Max in one box, with no soldering to begin.
 
 **What the full ADV Max adds.** The $33 is the entry point, not the finished build. Prices are M5Stack's shop prices on
-2026-12-28, before shipping; parts with no price here were not priced from a source.
+2026-12-28, before shipping, unless the row says otherwise; parts with no price here were not priced from a source.
 
 | Part | Job | Price |
 |---|---|---|
@@ -35,10 +35,10 @@ That is the processor, screen, sound and storage of the ADV Max in one box, with
 | [M5Stack 9-DoF IMU Unit](https://shop.m5stack.com/products/9-dof-imu-unit-bmi270-bmm350) | Motion sensor | $8.50 |
 | ESP32-S3 screw terminal breakout | Holds the ESP32-S3 so each wire has a terminal | not priced |
 | Seeed Grove Infrared Emitter | Infrared | not priced |
-| NULLLAB PM11 battery board | Battery, charger, switch | not priced |
+| NULLLAB PM11 battery board, 1200 mAh | Battery, charger, switch | $9.99 (the owner's listing, 2026-12-28) |
 | Diode, two resistors, a capacitor, perfboard, sockets, antenna | Battery feed, expansion bay, antenna | not priced |
 
-The three priced add-ons come to $27.00, so the kit plus keyboard, audio and motion is about $60. `docs/build-checklist.md`
+The four priced add-ons come to $36.99, so the kit plus keyboard, audio, motion and battery is about $70. `docs/build-checklist.md`
 has the full parts list.
 
 ## What is here
@@ -94,6 +94,9 @@ kept for other projects, install a second copy in `%USERPROFILE%\.platformio-adv
   output capacitor where the ADV has 22 uF (calculated, not heard).
 - The ADV charges and flashes through one USB-C socket. The ADV Max has separate ones: the PM11's to charge, the
   ESP32-S3's to flash.
+- The PM11 has no low-battery cutoff: its maker says so. The seller's picture names a protection circuit on the cell
+  itself. That kind is a last-resort cutoff at a voltage low enough to wear the cell, and its level is not published,
+  so do not rely on it. Recharge when one light is left, and switch off when idle.
 - Which antenna the ESP32-S3 board uses as delivered is not known (`docs/case-layout.md`).
 - The breakout in the diagrams is a typical 44-terminal one. Go by the printed labels, not by position.
 
