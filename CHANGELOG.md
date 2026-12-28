@@ -1,5 +1,16 @@
 # Change log
 
+## 2026-12-28, version 8: speaker grille to the back, peg field on the front, Cap seat on top
+- Case layout: the speaker stays where LAFVIN glued it and its grille moves to the back cover (opening 10).
+- The front bay now has a 3 x 7 field of 4.8 mm holes on an 8 mm pitch, with the motion unit and the 1 to 3 Hub drawn
+  to scale and pinned on with LEGO Technic pins. The Grove sockets moved to the bay's right edge to make room.
+- The 14-pin EXT header moves to the top edge, in the middle of an 84 mm seat so ADV Caps attach as on the ADV, with two
+  screw points on the back. The antenna socket and infrared window moved clear of the seat. Cap dimensions are scaled
+  from M5Stack's drawings; `docs/case-layout.md` lists what must be measured.
+- Hole spacing (16 mm) is scaled from M5Stack's dimension drawings, not read from a printed number. Measure a unit first.
+- Parts list: Atomic Audio-3.5 Base required; Atomic Voice Base and 1 to 3 Hub optional.
+- Checks: KiCad rules 0 violations; wiring check agrees; 10 diagrams. Firmware unchanged since version 5.
+
 ## 2026-12-28, version 7: expansion bay wiring, parts and build checklist
 - New page `8b-expansion-bay`: every pin of the 14-pin EXT header and the three Grove ports, with the terminal it goes to.
 - Schematic page 6: the bay's sockets (J4, J5, J12, J13). J4 and J5 moved there from page 2.

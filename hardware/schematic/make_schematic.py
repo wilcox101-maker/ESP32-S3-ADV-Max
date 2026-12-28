@@ -414,7 +414,7 @@ def bay_sheet():
            "3. Pin 2, 5VIN, is left empty: M5Stack's page does not give its direction or limits.\n"
            "4. SCK, MOSI and MISO are shared with the microSD card, as on the ADV.\n"
            "5. A unit on J12 or J13 that runs from 5 V must still hold SDA and SCL at 3.3 V. Measure it alone first.\n"
-           "6. The bay's unit dock and speaker grille are mechanical. The speaker stays on J10, page 3, on a longer lead if needed.\n"
+           "6. The bay's peg field for M5Stack units is mechanical. The speaker stays where LAFVIN glued it, on J10, page 3.\n"
            "7. An ADV Cap module should match electrically. Whether it fits mechanically is not checked.", 14, 120, 1.6)
     return s
 

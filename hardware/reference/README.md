@@ -17,6 +17,15 @@ The device being matched: pin map, EXT header, Grove port, schematic.
 | [Stamp-S3A schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1150/Sch_StampS3_v0.3.3.pdf) | `2f9610aecc5a5d2e` |
 | 27 photos and drawings from the pages above | see the pages |
 
+## M5Stack Cap LoRa-1262
+Used for how an ADV Cap attaches: its width, connector position and screw tabs.
+
+| Document | SHA-256 (first 16) |
+|---|---|
+| [Cap LoRa-1262 product page](https://docs.m5stack.com/en/cap/Cap_LoRa-1262) | read 2026-12-28 |
+| [Cap LoRa-1262 dimension drawing](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1208/U214-00-cap1262-model-size.pdf) | read 2026-12-28 |
+| [Cap LoRa-1262 schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1208/U214-sche-Cap-LoRa1262_SCH_V1.1_20251029_2025_11_07_22_53_19.pdf) | read 2026-12-28 |
+
 ## M5Stack Atomic Audio-3.5 Base (A166)
 Sound chip, microphone, headphone jack.
 
