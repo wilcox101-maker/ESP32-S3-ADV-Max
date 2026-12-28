@@ -42,8 +42,8 @@ soldered board under it carries everything and replaces the breadboard.
 - **Two units side by side (the owner, 2026-12-28).** Two units need 48 mm and the bay is 40.4 mm wide. So the second
   unit overhangs the bare left margin of the LAFVIN board by about 5.6 mm and stops about 1.8 mm short of the screen
   module, and its right-hand pin lands over that margin. Whether a pin boss fits above the board there depends on the
-  case depth, which is not set. A fitted Cap lies along the top edge above both units, so a unit that must see out
-  of the top, such as a distance sensor, is blocked while a Cap is on.
+  case depth, which is not set. The Cap seat is over the LAFVIN board, so a fitted Cap does not cover the units. They share
+  the top edge above the bay with the antenna socket and the infrared window.
 - **Speaker.** It stays where LAFVIN glued it, on the back of the board. The grille goes in the back cover over it, so
   the lead needs no extension.
 - Drawn pin by pin in `hardware/diagrams/8b-expansion-bay.png` and on schematic page 6.
@@ -88,8 +88,11 @@ modules". Its dimension drawings for the ADV and for the Cap LoRa-1262 show how 
   M2 x 4 mm screws.
 
 So the case's top edge has a flat seat 84 mm wide with the EXT header in its middle, two screw points on the back
-cover, and nothing else inside that width. The antenna socket and infrared window moved to the other 46 mm of the top
-edge.
+cover, and nothing else inside that width. The owner's placement (2026-12-28): the header is centred over the LAFVIN
+board, which is 84.6 mm wide, so a Cap sits over the board and leaves the top edge above the bay free. The antenna
+socket and infrared window are on that other 46 mm, above the bay. The header is then not on the bay board: it sits
+on its own small carrier behind the LAFVIN board's top edge, with 13 wires to the bay board. The antenna socket ends
+about 2 mm from the seat's end, which is tight.
 
 **Not given by the drawings, so measure a real ADV or Cap before printing:** the printed dimensions did not render in
 the PDFs, so the 56 mm screw spacing is scaled from the drawings; the peg size and position; how far below the top edge
