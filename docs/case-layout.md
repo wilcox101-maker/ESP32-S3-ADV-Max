@@ -24,7 +24,7 @@ on the real parts yet.
 | | Microphone pinhole | Back | The microphone is on the audio base |
 
 ## Expansion bay
-The LAFVIN board is 84.6 mm wide and the keyboard 128 mm, which leaves about 43 x 75 mm beside the screen. A small
+The LAFVIN board is 84.6 mm wide and the keyboard 128 mm, which left about 43 x 75 mm beside the screen. The case is now 8 mm wider, so the space is about 51 x 75 mm. A small
 soldered board under it carries everything and replaces the breadboard.
 
 | In the bay | Wired to |
@@ -40,9 +40,9 @@ soldered board under it carries everything and replaces the breadboard.
   render, so measure a real unit before printing. 16 mm is two steps of LEGO Technic's 8 mm pitch, and a Technic pin is
   4.8 mm across; those two LEGO figures are the commonly published ones, not taken from a LEGO document.
 - **Two units side by side (the owner, 2026-12-28).** Two units need 48 mm. The bay is 48.4 mm wide and its peg field
-  six holes across, so both fit inside it. The bay's last 6 mm lies over the LAFVIN board's left margin and amplifier
-  module (see Top cover). The Cap seat is over the LAFVIN board, so a fitted Cap does not cover the units. They share
-  the top edge above the bay with the antenna socket and the infrared window.
+  six holes across, so both fit inside it, clear of the LAFVIN board. The Cap seat is over the LAFVIN board, so a
+  fitted Cap does not cover the units. They share the top edge above the bay with the antenna socket and the infrared
+  window.
 - **Speaker.** It stays where LAFVIN glued it, on the back of the board. The grille goes in the back cover over it, so
   the lead needs no extension.
 - Drawn pin by pin in `hardware/diagrams/8b-expansion-bay.png` and on schematic page 6.
@@ -63,7 +63,7 @@ soldered board under it carries everything and replaces the breadboard.
 - Keep the battery and any metal away from whichever antenna is in use.
 
 ## Sizes used
-Inside 130 x 138 mm: Tab5 Keyboard 128 x 59.4, LAFVIN board cut to 84.6 x 75, breakout about 62 x 86 (typical, measure
+Inside 138 x 138 mm, about 143 x 143 mm outside (8 mm wider than before, so that the bay's sixth column of peg holes is clear of the LAFVIN board): Tab5 Keyboard 128 x 59.4, LAFVIN board cut to 84.6 x 75, breakout about 62 x 86 (typical, measure
 yours), PM11 56 x 40, audio base 24 x 48 x 17.5. Depth is not set: it depends on the stack of screen, LAFVIN board,
 breakout terminals and jumper plugs, which needs measuring.
 
@@ -86,12 +86,14 @@ Measure the real breakout and the height of everything.
   1.2 mm dark rim, a thin orange inlay line and a 1.6 mm outer chamfer.
 - **Display bezel.** It surrounds the screen module's glass, 54 x 40 mm, taken from LAFVIN's front photo.
 - **Expansion bay boundary.** A plain rectangle 48.8 mm wide, as wide as two 24 mm units side by side. The peg holes
-  are six across (the owner, 2026-12-28: "Increased lego pin holes one row in width too."), with 24 spare holes below
-  the Grove sockets. The bay and the bezel are 1.8 mm apart and line up along the top. The case did not grow: the
-  bay's last 6 mm, and with it the sixth column of holes, lies over the LAFVIN board's left margin and its amplifier
-  module. A Technic pin needs about 8 mm of hole, so those holes only work if the cover stands that far above the
-  amplifier. The other way is a case 8 mm wider, which no drawing shows yet.
-- **Keyboard.** Only its body shows. The cover hides its pin header and clips.
+  are six across (the owner, 2026-12-28: "Increased lego pin holes one row in width too." and "One row to the right…
+  under the right hand M5 unit."), with 24 spare holes below the Grove sockets. To keep every hole clear of the LAFVIN
+  board, so that a Technic pin can go its full depth, the case grew 8 mm wider: 138 mm inside, about 143 mm outside.
+  The LAFVIN board, screen, EXT header and Cap seat moved 8 mm to the right and the keyboard is centred. The bay and
+  the bezel line up along the top, about 10 mm apart.
+- **Clean render.** `hardware/diagrams/8d-top-cover-clean.png` is the same view with shading and no callouts.
+- **Keyboard.** Only its body shows. The cover hides its pin header and clips. Legends follow M5Stack's product
+  pictures: lower-case words, and symbols on the last column.
 - **Not settled.** Rim height and button cap travel depend on the case depth. The screen picture is a mock-up. It is a design render, not a printable model.
 
 ## Cap seat (the owner, 2026-12-28: "Caps need to be able to connect in traditional way.")
@@ -106,7 +108,7 @@ modules". Its dimension drawings for the ADV and for the Cap LoRa-1262 show how 
 So the case's top edge has a flat seat 84 mm wide with the EXT header in its middle, two screw points on the back
 cover, and nothing else inside that width. The owner's placement (2026-12-28): the header is centred over the LAFVIN
 board, which is 84.6 mm wide, so a Cap sits over the board and leaves the top edge above the bay free. The antenna
-socket and infrared window are on that other 46 mm, above the bay. The header is then not on the bay board: it sits
+socket and infrared window are on the other 54 mm, above the bay. The header is then not on the bay board: it sits
 on its own small carrier behind the LAFVIN board's top edge, with 13 wires to the bay board. The antenna socket ends
 about 2 mm from the seat's end, which is tight.
 

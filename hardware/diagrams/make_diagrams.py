@@ -449,18 +449,18 @@ def bay_page():
 
 def case_page():
     """Layout for a 3D printed case: the front as you hold it, and the back with its cover off."""
-    W0, H0, K, top = 130.0, 138.0, 0.84, 37
+    W0, H0, K, top = 138.0, 138.0, 0.84, 37
 
     def mark(n, x, y):
         return circle(x, y, 2.5, "#c2571a") + text(x, y + 1.05, n, 3.1, "#fff", "middle", 700)
 
     shell = rect(-2.5, -2.5, W0 + 5, H0 + 5, "#d9dde2", 5, 'stroke="#6b7480" stroke-width=".4"') + rect(0, 0, W0, H0, "#f7f8f9", 3)
     # front
-    f = shell + group(lafvin_front(screen=rect(15.2, 3.2, 48.96, 36.72, "#0b1016") + text(39.7, 22.6, "2.4 in screen", 3, "#ff9d1c", "middle", 600)), 44.4, 1)
-    f += Tab5Keyboard(1, 78).draw()
+    f = shell + group(lafvin_front(screen=rect(15.2, 3.2, 48.96, 36.72, "#0b1016") + text(39.7, 22.6, "2.4 in screen", 3, "#ff9d1c", "middle", 600)), 52.4, 1)
+    f += Tab5Keyboard(5, 78).draw()
     # expansion bay, in the space left of the screen
-    f += rect(2, 2, 48.4, 73, "#eceff2", 2, 'stroke="#9aa0a7" stroke-width=".3" fill-opacity=".9"')
-    f += rect(44.7, -12.6, 84, 9.6, "none", 1.5, 'stroke="#c2571a" stroke-width=".5" stroke-dasharray="2 1.2"') + text(44.7 + 45, -6.4, "ADV Cap seat, 84 mm wide", 2.4, "#c2571a", "middle", 700) + rect(77.4, -2.7, 18.6, 2.9, "#ff9d1c", 0.4) + mark(11, 44.7 + 6, -7.8)
+    f += rect(2, 2, 48.4, 73, "#eceff2", 2, 'stroke="#9aa0a7" stroke-width=".3" ')
+    f += rect(52.7, -12.6, 84, 9.6, "none", 1.5, 'stroke="#c2571a" stroke-width=".5" stroke-dasharray="2 1.2"') + text(52.7 + 45, -6.4, "ADV Cap seat, 84 mm wide", 2.4, "#c2571a", "middle", 700) + rect(85.4, -2.7, 18.6, 2.9, "#ff9d1c", 0.4) + mark(11, 52.7 + 6, -7.8)
     for i, (name, colour) in enumerate((("G1 G2", "#17191c"), ("I2C", "#c62f2f"), ("I2C", "#c62f2f"))):  # Grove sockets, in a row under the units
         gx0 = 6.4 + i * 14.4
         f += rect(gx0, 30.6, 10.4, 6, "#f4f4f1", 0.5, f'stroke="{colour}" stroke-width=".7"') + "".join(rect(gx0 + 1.6 + p * 2, 32.2, 0.9, 2.8, "#8c949e") for p in range(4)) + text(gx0 + 5.2, 39.8, name, 1.9, "#1d232b", "middle", 700)
@@ -484,11 +484,11 @@ def case_page():
     f += group(unit(3, 24, "Motion unit", 0), -2.4, 0) + group(unit(3, 24, "Second unit", 0), 21.6, 0) + group(unit(43, 32, "", 3), -2.4, 0) + text(14, 60.2, "1 to 3 Hub", 1.9, "#1d232b", "middle", 700)
     f += "".join(f'<path d="M{x} 2.2 v-3.4 m-1.6 1.8 l1.6 -1.8 l1.6 1.8" fill="none" stroke="#c2571a" stroke-width=".6"/>' for x in (14, 38))
     f += mark(9, 26, 78.5)
-    f += rect(W0 - 0.2, 46, 2.9, 14, "#ff9d1c", 0.4) + mark(7, W0 + 6.5, 53) + mark(8, 44.4 + 60, 64.3)
+    f += rect(W0 - 0.2, 46, 2.9, 14, "#ff9d1c", 0.4) + mark(7, W0 + 6.5, 53) + mark(8, 52.4 + 60, 64.3)
     # back, cover off: left and right are swapped
     lv = LafvinRear(1, 1)
-    b = shell + lv.draw() + rect(1, 78, 128, 59.4, "#c3c6ca", 4, 'stroke="#a4a8ad" stroke-width=".25"') + text(0, 0, "", 2.6)
-    gx, gy = 67, H0 - 87
+    b = shell + lv.draw() + rect(5, 78, 128, 59.4, "#c3c6ca", 4, 'stroke="#a4a8ad" stroke-width=".25"') + text(0, 0, "", 2.6)
+    gx, gy = 75, H0 - 87
     bo = Breakout(0, 0)
     b += f'<g transform="translate({gx + bo.W} {gy + bo.H}) rotate(180)">{bo.draw()}</g>'
     ix, iy = gx + bo.W - 17 - IPEX[0], gy + bo.H - 9.2 - IPEX[1]
@@ -496,30 +496,30 @@ def case_page():
     b += f'<g transform="translate(25.6 {H0 - 1.4}) rotate(-90)">{group(pm11_board())}</g>'
     b += audio_base(1.2, H0 - 49)[0]
     b += rect(26, 36, 39, 28.5, "none", 4, 'stroke="#c2571a" stroke-width=".6" stroke-dasharray="2 1.2"') + mark(10, 45.5, 31.5)
-    b += rect(107, 3, 20, 20, "#12509e", 1) + circle(117, 6.6, 2.5, "#5c4f8c") + text(117, 15, "Infrared", 2.6, "#fff", "middle", 600)
-    b += rect(97, 25, 31, 24, "#2f7d4a", 1, 'stroke="#1f5a34" stroke-width=".3"') + "".join(text(112.5, 31.5 + i * 3.6, w, 2.3, "#fff", "middle", 600) for i, w in enumerate(("Bay board:", "Grove ports, diode,", "battery divider,", "wires to EXT")))
+    b += rect(115, 3, 20, 20, "#12509e", 1) + circle(125, 6.6, 2.5, "#5c4f8c") + text(125, 15, "Infrared", 2.6, "#fff", "middle", 600)
+    b += rect(105, 25, 31, 24, "#2f7d4a", 1, 'stroke="#1f5a34" stroke-width=".3"') + "".join(text(120.5, 31.5 + i * 3.6, w, 2.3, "#fff", "middle", 600) for i, w in enumerate(("Bay board:", "Grove ports, diode,", "battery divider,", "wires to EXT")))
     b += rect(32.7, 1, 21.2, 9.6, "#2f7d4a", 1, 'stroke="#1f5a34" stroke-width=".3"') + rect(34, 1.6, 18.6, 7.4, "#17191c", 0.4) + "".join(rect(34.8 + c * PITCH, 2.6 + r * PITCH, 1.5, 1.5, "#000", 0.1, 'stroke="#d9b55b" stroke-width=".3"') for c in range(7) for r in range(2))
     b += "".join(circle(cx, 14.5, 1.6, "#d9b55b", 'stroke="#59616b" stroke-width=".3"') + circle(cx, 14.5, 0.7, "#17191c") + text(cx, 19, "Cap screw", 1.7, "#ffd38a", "middle", 600) for cx in (15.3, 71.3))
     b += rect(1.3, -12.6, 84, 9.6, "none", 1.5, 'stroke="#c2571a" stroke-width=".5" stroke-dasharray="2 1.2"') + text(1.3 + 45, -6.4, "ADV Cap seat, 84 mm wide", 2.4, "#c2571a", "middle", 700) + rect(34, -2.7, 18.6, 2.9, "#ff9d1c", 0.4) + mark(11, 1.3 + 6, -7.8)
     for n, x, w in ((4, 13.2, 8), (2, 25.6 + 18, 9), (3, 25.6 + 28.2, 11), (1, gx + 31, 24)):
         b += rect(x - w / 2, H0 - 0.2, w, 2.9, "#ff9d1c", 0.4) + mark(n, x - (2.4 if n == 2 else -2.4 if n == 3 else 0), H0 + 7)
-    b += mark(5, ix + 8, -4.5) + rect(111, -2.7, 12, 2.9, "#ff9d1c", 0.4) + mark(6, 117, -7) + rect(-2.7, 46, 2.9, 14, "#ff9d1c", 0.4) + mark(7, -6.5, 53)
-    ax, bx = 20, 172
+    b += mark(5, ix + 8, -4.5) + rect(119, -2.7, 12, 2.9, "#ff9d1c", 0.4) + mark(6, 125, -7) + rect(-2.7, 46, 2.9, 14, "#ff9d1c", 0.4) + mark(7, -6.5, 53)
+    ax, bx = 18, 170
     s = f'<g transform="translate({ax} {top}) scale({K})">{f}</g><g transform="translate({bx} {top}) scale({K})">{b}</g>'
     s += text(ax, 24.4, "From the front", 2.8, weight=700) + text(bx, 24.4, "From the back, cover off", 2.8, weight=700)
     left = ["1  The ESP32-S3's two USB-C sockets, for flashing. A cover is fine.", "2  Battery slide switch", "3  Charging USB-C, lower edge", "4  3.5 mm headphone jack, lower edge", "10  Speaker grille, in the back cover over LAFVIN's speaker", "11  EXT header, top edge, centred over the LAFVIN board"]
     mid = ["5  Antenna socket, top edge", "6  Infrared window, top edge", "7  microSD card, on the right as you hold it", "8  RESET and GO buttons, front", "9  Expansion bay: two units side by side, Grove ports, peg holes", ""]
     for i, (p, q) in enumerate(zip(left, mid)):
         s += text(14, 169.4 + i * 4.1, p, 2.6, weight=600) + text(110, 169.4 + i * 4.1, q, 2.6, weight=600)
-    for i, words in enumerate(("Inside 130 x 138 mm, about 135 x 143 mm outside. Depth: not set yet.", "The back cover needs a microphone pinhole.", "The printed antenna ends up boxed in. Espressif asks for 15 mm", "clear around one, so plan on the external antenna.", "A Cap sits over the LAFVIN board, clear of the bay.")):
+    for i, words in enumerate(("Inside 138 x 138 mm, about 143 x 143 mm outside. Depth: not set yet.", "The back cover needs a microphone pinhole.", "The printed antenna ends up boxed in. Espressif asks for 15 mm", "clear around one, so plan on the external antenna.", "A Cap sits over the LAFVIN board, clear of the bay.")):
         s += text(196, 172 + i * 4.3, words, 2.6)
     out = page("Case layout", "3D printed case: ports, antenna and openings", "Charging and headphones on the lower edge. A layout plan to scale, not a printable model yet. Parts lie over the boards behind them.", s)
     return out.replace("The breakout is a typical one, so go by the printed labels. Not yet tested on hardware.", "Measure the real breakout, plugs and button heights before printing.")
 
 
-def cover_page():
+def cover_page(clean=False):
     """The assembled case from the front with its top cover on: display bezel, framed expansion bay, keyboard."""
-    W0, H0, K, ax, top = 130.0, 138.0, 0.98, 22, 40
+    W0, H0, K, ax, top = 138.0, 138.0, 0.98, 20, 40
     DARK, EDGE, FLOOR, GLOW = "#16191d", "#4a525c", "#22262c", "#ff9d1c"
 
     def mark(n, x, y):
@@ -543,17 +543,22 @@ def cover_page():
         u += rect(x + 8, y + 18.4, 8, 5.6, "#e9e9e4", 0.4, 'stroke="#8c949e" stroke-width=".3"') + "".join(rect(x + 9.2 + q * 1.6, y + 20, 0.8, 2.4, "#8c949e") for q in range(4))
         return u + text(x + 12, y + 5.6, label, 1.9, "#1d232b", "middle", 700)
 
-    f = rect(-2.5, -2.5, W0 + 5, H0 + 5, "#22262b", 5, 'stroke="#0c0e10" stroke-width=".4"') + rect(-1.3, -1.3, W0 + 2.6, H0 + 2.6, "#30353c", 4)
+    f = rect(-2.5, -2.5, W0 + 5, H0 + 5, "#22262b", 5, 'stroke="#0c0e10" stroke-width=".4"') + rect(-1.3, -1.3, W0 + 2.6, H0 + 2.6, "url(#cov)" if clean else "#30353c", 4)
     # top edge, seen past the cover: Cap seat and EXT header over the LAFVIN board, antenna and infrared above the bay
-    sma = W0 - (67 + Breakout(0, 0).W - 17 - IPEX[0])
-    f += rect(44.7, -12.6, 84, 9.6, "none", 1.5, 'stroke="#c2571a" stroke-width=".5" stroke-dasharray="2 1.2"') + text(44.7 + 45, -6.4, "ADV Cap seat, 84 mm wide", 2.4, "#c2571a", "middle", 700)
-    f += rect(77.4, -3.4, 18.6, 1.6, "#0a0b0d", 0.3, 'stroke="#d9b55b" stroke-width=".3"') + rect(sma - 4, -3.6, 8, 1.6, "#d9b55b", 0.3) + rect(sma - 2.6, -9, 5.2, 5.6, "#d9b55b", 0.4) + rect(7, -3.4, 12, 1.4, "#3a1c4a", 0.5, 'stroke="#8f6bb0" stroke-width=".3"')
+    sma = W0 - (75 + Breakout(0, 0).W - 17 - IPEX[0])
+    if not clean:
+        f += rect(52.7, -12.6, 84, 9.6, "none", 1.5, 'stroke="#c2571a" stroke-width=".5" stroke-dasharray="2 1.2"') + text(52.7 + 45, -6.4, "ADV Cap seat, 84 mm wide", 2.4, "#c2571a", "middle", 700)
+    f += rect(85.4, -3.4, 18.6, 1.6, "#0a0b0d", 0.3, 'stroke="#d9b55b" stroke-width=".3"') + rect(sma - 4, -3.6, 8, 1.6, "#d9b55b", 0.3) + rect(sma - 2.6, -9, 5.2, 5.6, "#d9b55b", 0.4) + rect(7, -3.4, 12, 1.4, "#3a1c4a", 0.5, 'stroke="#8f6bb0" stroke-width=".3"')
+    scr = ""
     # display bezel
-    f += frame(box(55, 2.4, 58, 40.4)) + rect(57, 2.8, 54, 39.6, "#07090b", 1.2) + rect(59.6, 4.2, 48.96, 36.72, "#0b1320")
-    f += rect(59.6, 4.2, 48.96, 4.6, "#13233a") + text(61.4, 7.5, "ADV Max", 2.4, GLOW, weight=700) + text(106.8, 7.5, "100%", 2, "#9fb3c8", "end", 600)
+    scr += frame(box(55, 2.4, 58, 40.4)) + rect(57, 2.8, 54, 39.6, "#07090b", 1.2) + rect(59.6, 4.2, 48.96, 36.72, "#0b1320")
+    scr += rect(59.6, 4.2, 48.96, 4.6, "#13233a") + text(61.4, 7.5, "ADV Max", 2.4, GLOW, weight=700) + text(106.8, 7.5, "100%", 2, "#9fb3c8", "end", 600)
     for i, (name, on) in enumerate((("Apps", True), ("Files", False), ("Radio", False), ("Settings", False))):
-        f += rect(61.6 + i * 11.6, 13.6, 10, 10, GLOW if on else "#1b2a40", 1.6) + text(66.6 + i * 11.6, 27.6, name, 1.8, "#e9ecef" if on else "#9fb3c8", "middle", 600)
-    f += text(61.4, 37.6, "320 x 240, ADV apps use 240 x 135", 1.8, "#6f8299")
+        scr += rect(61.6 + i * 11.6, 13.6, 10, 10, GLOW if on else "#1b2a40", 1.6) + text(66.6 + i * 11.6, 27.6, name, 1.8, "#e9ecef" if on else "#9fb3c8", "middle", 600)
+    scr += text(61.4, 37.6, "320 x 240, ADV apps use 240 x 135", 1.8, "#6f8299")
+    if clean:
+        scr += '<path d="M57 2.8 h30 l-22 39.6 h-8 z" fill="#fff" fill-opacity=".05"/>'
+    f += group(scr, 8, 0, shadow=False)
     # expansion bay: stepped so that two 24 mm units fit side by side along the top
     f += frame(box(1.6, 2.4, 48.8, 72.2), FLOOR)
     f += unit(2, 3.2, "Motion unit") + unit(26, 3.2, "Second unit")
@@ -561,30 +566,40 @@ def cover_page():
         gx0 = 6.4 + i * 14.4
         f += rect(gx0, 31.4, 10.4, 6, "#f4f4f1", 0.5, f'stroke="{colour}" stroke-width=".7"') + "".join(rect(gx0 + 1.6 + q * 2, 33, 0.9, 2.8, "#8c949e") for q in range(4)) + text(gx0 + 5.2, 41, name, 1.9, "#d5dae0", "middle", 700)
     f += "".join(circle(5.8 + c * 8, 47.6 + r * 8, 2.4, "#0c0e10", 'stroke="#59616b" stroke-width=".3"') for c in range(6) for r in range(4))
+    low = ""
     # below the screen: name plate and the two buttons
-    f += text(56, 54.6, "ADV MAX", 5.2, "#e9ecef", weight=700, extra='letter-spacing=".6"') + text(56.2, 58.8, "ESP32-S3 N16R8", 2, "#9aa0a7", weight=600) + rect(56.2, 60.8, 18, 0.5, GLOW)
+    low += text(56, 54.6, "ADV MAX", 5.2, "#e9ecef", weight=700, extra='letter-spacing=".6"') + text(56.2, 58.8, "ESP32-S3 N16R8", 2, "#9aa0a7", weight=600) + rect(56.2, 60.8, 18, 0.5, GLOW)
     for bx, name, colour in ((84, "RESET", "#59616b"), (94.2, "GO", GLOW)):
-        f += circle(bx, 64.3, 3.4, DARK, f'stroke="{EDGE}" stroke-width=".4"') + circle(bx, 64.3, 2.5, colour) + text(bx, 71.2, name, 1.9, "#d5dae0", "middle", 700)
+        low += circle(bx, 64.3, 3.4, DARK, f'stroke="{EDGE}" stroke-width=".4"') + circle(bx, 64.3, 2.5, colour) + text(bx, 71.2, name, 1.9, "#d5dae0", "middle", 700)
+    f += group(low, 8, 0, shadow=False)
     f += rect(W0 + 1.1, 46, 1.4, 14, "#0a0b0d", 0.4, 'stroke="#59616b" stroke-width=".25"')
     # keyboard surround, then the keyboard itself
-    f += rect(-0.1, 84.5, 130.2, 53.9, EDGE, 5.1) + rect(0.2, 84.8, 129.6, 53.3, DARK, 4.8) + rect(0.6, 85.2, 128.8, 52.5, "none", 4.4, f'stroke="{GLOW}" stroke-width=".3"') + Tab5Keyboard(1, 78).draw(body_only=True)
-    f += mark(12, 118.5, 22) + mark(9, 26, 78.6) + mark(8, 104, 64.3) + mark(13, W0 + 8, 108) + mark(7, W0 + 8, 53) + mark(11, 44.7 + 78, -7.8) + mark(5, sma - 7, -7) + mark(6, 13, -8.5)
+    f += rect(3.9, 84.5, 130.2, 53.9, EDGE, 5.1) + rect(4.2, 84.8, 129.6, 53.3, DARK, 4.8) + rect(4.6, 85.2, 128.8, 52.5, "none", 4.4, f'stroke="{GLOW}" stroke-width=".3"') + Tab5Keyboard(5, 78).draw(body_only=True)
+    if clean:
+        defs = ('<defs><linearGradient id="cov" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4048"/><stop offset="1" stop-color="#282c32"/></linearGradient>'
+                '<radialGradient id="bg" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#f4f5f6"/><stop offset="1" stop-color="#c9ced4"/></radialGradient>'
+                '<filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3.5" stdDeviation="4.5" flood-color="#000" flood-opacity=".42"/></filter></defs>')
+        k = 1.16
+        body = f'<g transform="translate({(W - W0 * k) / 2:.2f} {21}) scale({k})" filter="url(#lift)">{f}</g>'
+        return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}mm" height="{H}mm" font-family="Inter, Segoe UI, Arial, sans-serif">'
+                f'{DEFS}{defs}{rect(0, 0, W, H, "url(#bg)")}{body}</svg>')
+    f += mark(12, 126.5, 22) + mark(9, 26, 78.6) + mark(8, 112, 64.3) + mark(13, W0 + 8, 108) + mark(7, W0 + 8, 53) + mark(11, 52.7 + 78, -7.8) + mark(5, sma - 7, -7) + mark(6, 13, -8.5)
     s = f'<g transform="translate({ax} {top}) scale({K})">{f}</g>'
     lines = ["# What you see", "12  Display bezel around the 2.4 in screen. The glass is 54 x 40 mm.", "9  Expansion bay, framed like the bezel: 48.8 mm wide, as wide as", "    two units side by side.",
              "    Two M5Stack units on LEGO Technic pegs, working ends toward", "    the top edge. Under them: Grove G1 G2, two Grove I2C ports,", "    and 24 spare peg holes, six across, for a hub or more units.",
              "8  RESET and GO, on LAFVIN's MENU and OPTION switches", "13  Keyboard for Tab5. The cover hides its pins and clips.", "7  microSD slot, right edge", "11  EXT header and Cap seat on the top edge, over the LAFVIN board",
              "5  Antenna socket, top edge", "6  Infrared window, top edge", "", "# One frame, three times",
-             "The bezel, the bay and the keyboard surround share one raised frame:", "a 1.2 mm dark rim, a thin orange inlay line and a 1.6 mm outer chamfer.", "The bay and the bezel are 1.8 mm apart and line up along the top.", "",
-             "# Not settled", "The sixth column of peg holes lies over the LAFVIN board and its", "amplifier. Those holes, the rim height and the button caps all", "depend on the case depth, which is not set.", "The screen picture is a mock-up. The firmware has not run on hardware.",
+             "The bezel, the bay and the keyboard surround share one raised frame:", "a 1.2 mm dark rim, a thin orange inlay line and a 1.6 mm outer chamfer.", "The case is 143 mm wide outside, so every peg hole is clear of the", "LAFVIN board. The bay and the bezel line up along the top.", "",
+             "# Not settled", "Rim height and button cap travel depend on the case depth,", "which is not set.", "The screen picture is a mock-up. The firmware has not run on hardware.",
              "Speaker grille, charging socket, jack and switch are on the back", "and the lower edge: see the case layout page."]
     for i, words in enumerate(lines):
-        s += text(170, 34 + i * 4.9, words[2:] if words.startswith("# ") else words, 2.75, "#1d232b", weight=700 if words.startswith("# ") else 400)
+        s += text(176, 34 + i * 4.9, words[2:] if words.startswith("# ") else words, 2.75, "#1d232b", weight=700 if words.startswith("# ") else 400)
     out = page("Top cover", "Top cover: display bezel, expansion bay and keyboard", "The assembled case from the front, to scale. A design render of the layout plan, not a printable model yet.", s)
     return out.replace("The breakout is a typical one, so go by the printed labels. Not yet tested on hardware.", "Measure the real parts before printing.")
 
 
 PAGES = {"0-overview": overview, "1-lafvin-ports": ports_page, "3-power-and-screen": screen_stage, "4-keyboard": keyboard_stage, "5-sd-and-sound": sound_stage,
-         "6-mic-motion-infrared": addons_stage, "7-battery": battery_stage, "8-case-layout": case_page, "8b-expansion-bay": bay_page, "8c-top-cover": cover_page,
+         "6-mic-motion-infrared": addons_stage, "7-battery": battery_stage, "8-case-layout": case_page, "8b-expansion-bay": bay_page, "8c-top-cover": cover_page, "8d-top-cover-clean": lambda: cover_page(clean=True),
          "9-pin-comparison": comparison}
 
 if __name__ == "__main__":

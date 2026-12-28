@@ -323,8 +323,9 @@ def header_pins(names, x, y, dx, dy, label_dx, label_dy, anchor, colours):
     return s
 
 
-TAB5_KEYS = ["Esc 1 2 3 4 5 6 7 8 9 0 - + Del".split(), "` ! @ # $ % ^ & * ( ) [ ] \\".split(), "Tab Q W E R T Y U I O P ; ' Bsp".split(),
-             "Sym Aa A S D F G H J K L ↑ _ Ent".split(), "Ctrl Alt Z X C V B N M . ← ↓ → Spc".split()]
+# Legends as printed, from M5Stack's product pictures: lower-case words, symbols on the last column.
+TAB5_KEYS = ["esc 1 2 3 4 5 6 7 8 9 0 - + del".split(), "` ! @ # $ % ^ & * ( ) [ ] \\".split(), "tab Q W E R T Y U I O P ; ' ⌫".split(),
+             "sym Aa A S D F G H J K L ↑ _ ↵".split(), "ctrl alt Z X C V B N M . ← ↓ → ␣".split()]
 
 
 class Tab5Keyboard:
@@ -352,7 +353,7 @@ class Tab5Keyboard:
             s += rect(4.3, y - 3.6, 119.4, 3, "#fbfbfa", 0.3)
             for c, key in enumerate(keys):
                 x = 8.7 + c * 8.5
-                colour = {"Esc": YELLOW, "Del": "#d6296e", "Tab": BLUE, "Sym": "#3465a4", "Aa": "#c8713a", "Ctrl": "#3bb3d8"}.get(key)
+                colour = {"esc": YELLOW, "del": "#d6296e", "tab": BLUE, "sym": "#3465a4", "Aa": "#c8713a", "ctrl": "#3bb3d8"}.get(key)
                 if colour:
                     s += rect(x - 3, y - 3.6, 6, 3, colour, 0.3)
                 s += text(x, y - 1.3, key, 2.1, "#fff" if colour and colour != YELLOW else "#1d232b", "middle", 700)
