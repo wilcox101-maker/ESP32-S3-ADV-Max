@@ -78,6 +78,20 @@ Measure the real breakout and the height of everything.
 - LAFVIN's assembly guide and photos, lafvin-retro-game-kit.readthedocs.io.
 - Panel-mount parts of the kind meant: Adafruit 3319 (3.5 mm stereo, 6.4 mm hole) and 4218 (USB-C, 21.5 mm hole).
 
+## Top cover
+
+`hardware/diagrams/8c-top-cover.png` shows the assembled case from the front with its top cover on (the owner,
+2026-12-28: "Render top case display bezel and features. Build Grove/Unit Expansion boundary to fit visual astetic.").
+
+- **One frame, three times.** The display bezel, the expansion bay and the keyboard surround share one raised frame: a
+  1.2 mm dark rim, a thin orange inlay line and a 1.6 mm outer chamfer.
+- **Display bezel.** It surrounds the screen module's glass, 54 x 40 mm, taken from LAFVIN's front photo.
+- **Expansion bay boundary.** It is stepped: 48.8 mm wide along the top so two 24 mm units sit inside it side by side,
+  and 40.4 mm wide below for the Grove sockets and 20 spare pegs. The step takes in the 5.6 mm where the second unit
+  lies over the LAFVIN board's bare margin. The bay and the bezel are 1.8 mm apart and line up along the top.
+- **Not settled.** Rim height, button cap travel and the peg bosses over the LAFVIN board all depend on the case
+  depth. The screen picture is a mock-up. It is a design render, not a printable model.
+
 ## Cap seat (the owner, 2026-12-28: "Caps need to be able to connect in traditional way.")
 M5Stack's Cardputer ADV page calls the 14-pin EXT header "the Cap-Bus expansion interface for connecting Cap series
 modules". Its dimension drawings for the ADV and for the Cap LoRa-1262 show how a Cap attaches:
