@@ -26,17 +26,17 @@ the kit holds:
 That is the processor, screen, sound and storage of the ADV Max in one box, with no soldering to begin.
 
 **What the full ADV Max adds.** The $33 is the entry point, not the finished build. Prices are M5Stack's shop prices on
-2026-12-28, before shipping, unless the row says otherwise; parts with no price here were not priced from a source.
+2026-12-28, before shipping, unless the row says otherwise; `---` means no price is given.
 
 | Part | Job | Price |
 |---|---|---|
 | [M5Stack Keyboard for Tab5](https://shop.m5stack.com/products/keyboard-for-tab5) | Keyboard | $11.00 |
 | [M5Stack Atomic Audio 3.5 Base](https://shop.m5stack.com/products/atomic-audio-3-5-base) | Microphone, sound chip, headphone jack | $7.50 |
 | [M5Stack 9-DoF IMU Unit](https://shop.m5stack.com/products/9-dof-imu-unit-bmi270-bmm350) | Motion sensor | $8.50 |
-| ESP32-S3 screw terminal breakout | Holds the ESP32-S3 so each wire has a terminal | not priced |
-| Seeed Grove Infrared Emitter | Infrared | not priced |
+| ESP32-S3 screw terminal breakout | Holds the ESP32-S3 so each wire has a terminal | --- |
+| Seeed Grove Infrared Emitter | Infrared | --- |
 | NULLLAB PM11 battery board, 1200 mAh | Battery, charger, switch | $9.99 (the owner's listing, 2026-12-28) |
-| Diode, two resistors, a capacitor, perfboard, sockets, antenna | Battery feed, expansion bay, antenna | not priced |
+| Diode, two resistors, a capacitor, perfboard, sockets, antenna | Battery feed, expansion bay, antenna | --- |
 | Optional: [M5Stack Atomic Voice Base](https://shop.m5stack.com/products/atomic-echo-base-with-microphone-and-speaker) | Takes the Audio 3.5 Base's place on the same wires. Same sound chip, but no headphone jack | $5.95 |
 | Optional: [M5Stack 1 to 3 Hub](https://shop.m5stack.com/products/mini-hub-module) | Splits one Grove port into three | $3.50 |
 
