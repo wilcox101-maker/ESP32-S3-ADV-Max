@@ -437,7 +437,7 @@ def bay_page():
             y = y0 + 4 + i * 6
             s += rect(gx + 3, y - 1, 7, 2, "#8c949e", 0.3) + line(gx + 13, y, gx + 24, y, "#1d232b", 1.5) + line(gx + 13, y, gx + 24, y, colour, 1.1)
             s += text(gx + 26, y + 0.9, name, 2.5) + pill(gx + 40, y + 0.9, term, {"GND": "#23262b", "5V": "#d8342b"}.get(term, "#1f56a8"))
-    notes = ["# How to wire it", "Solder the header and the three Grove sockets to one small board that sits under the bay.", "Run one wire from each pin to the blue terminal named beside it.",
+    notes = ["# How to wire it", "Solder the three Grove sockets to one small board under the bay. The header sits at the case's top edge.", "Run one wire from each pin to the blue terminal named beside it.",
              "8, 9, 5V and GND carry several wires, so give each a strip of joined pads on the board and one wire to the terminal.", "The keyboard, audio base and battery divider join those same strips, so this board replaces the breadboard.", "",
              "# Take care", "SCK, MOSI and MISO are the microSD card's lines too, as on the ADV.", "A Grove unit fed from 5 V must hold yellow and white at 3.3 V. Measure it alone first.",
              "Unplug power before fitting anything to the EXT header."]
@@ -460,14 +460,29 @@ def case_page():
     f += Tab5Keyboard(1, 78).draw()
     # expansion bay, in the space left of the screen
     f += rect(2, 2, 40.4, 73, "#eceff2", 2, 'stroke="#9aa0a7" stroke-width=".3"') + text(22.2, 6.2, "EXPANSION BAY", 2.2, "#4a525c", "middle", 700)
-    f += rect(4.4, 8.4, 18.6, 5.9, "#17191c", 0.4) + "".join(rect(5.2 + c * PITCH, 9.2 + r * PITCH, 1.5, 1.5, "#000", 0.1, 'stroke="#d9b55b" stroke-width=".3"') for c in range(7) for r in range(2))
-    f += text(25, 10.8, "EXT, 14 pins", 2.2, weight=700) + text(25, 13.8, "ADV order", 2.1, "#4a525c")
-    for i, (name, colour) in enumerate((("G1 G2", "#17191c"), ("I2C", "#c62f2f"), ("I2C", "#c62f2f"))):
-        gx0 = 4.4 + i * 12.8
-        f += rect(gx0, 17, 10.4, 6, "#f4f4f1", 0.5, f'stroke="{colour}" stroke-width=".7"') + "".join(rect(gx0 + 1.6 + p * 2, 18.6, 0.9, 2.8, "#8c949e") for p in range(4)) + text(gx0 + 5.2, 26.2, name, 2.1, "#1d232b", "middle", 700)
-    f += rect(4.4, 28.6, 24, 24, "#fbfbfa", 1.2, 'stroke="#9aa0a7" stroke-width=".3" stroke-dasharray="1.4 1"') + "".join(circle(8.4 + c * 16, 32.6 + r * 16, 2.4, "#d9dde2", 'stroke="#9aa0a7" stroke-width=".25"') for c in range(2) for r in range(2))
-    f += text(16.4, 40, "Unit dock", 2.3, "#4a525c", "middle", 700) + text(16.4, 43.2, "24 x 24", 2.1, "#4a525c", "middle") + text(35.4, 38, "Motion", 2.1, "#4a525c", "middle") + text(35.4, 41, "unit", 2.1, "#4a525c", "middle") + text(35.4, 44, "fits here", 2.1, "#4a525c", "middle")
-    f += rect(4.4, 57, 36, 16.4, "#d9dde2", 2, 'stroke="#9aa0a7" stroke-width=".3"') + "".join(rect(7.4 + c * 2.8, 59.2, 1.3, 12, "#6b7480", 0.6) for c in range(11)) + text(22.4, 55.9, "Speaker grille", 2.1, "#4a525c", "middle", 700)
+    f += text(22.2, 11.6, "EXT header: on the top edge", 2, "#4a525c", "middle", 600)
+    f += rect(0, -12.6, 84, 9.6, "none", 1.5, 'stroke="#c2571a" stroke-width=".5" stroke-dasharray="2 1.2"') + text(0 + 45, -6.4, "ADV Cap seat, 84 mm wide", 2.4, "#c2571a", "middle", 700) + rect(32.7, -2.7, 18.6, 2.9, "#ff9d1c", 0.4) + mark(11, 0 + 6, -7.8)
+    for i, (name, colour) in enumerate((("G1 G2", "#17191c"), ("I2C", "#c62f2f"), ("I2C", "#c62f2f"))):  # Grove sockets, down the bay's right edge
+        gy0 = 17 + i * 13.4
+        f += rect(34.6, gy0, 6, 10.4, "#f4f4f1", 0.5, f'stroke="{colour}" stroke-width=".7"') + "".join(rect(36.2, gy0 + 1.6 + p * 2, 2.8, 0.9, "#8c949e") for p in range(4))
+        f += text(0, 0, name, 1.9, "#1d232b", "middle", 700, f'transform="translate(33.4 {gy0 + 5.2}) rotate(-90)"')
+    # peg field: 4.8 mm holes on LEGO Technic's 8 mm pitch. M5Stack units have two such holes 16 mm apart.
+    for c in range(3):
+        for r in range(7):
+            f += circle(8.4 + c * 8, 21 + r * 8, 2.4, "#cfd4d9", 'stroke="#8c949e" stroke-width=".25"')
+
+    def unit(y, h, label, ports_top):
+        """An M5Stack unit to scale: 24 mm wide, two LEGO holes 16 mm apart and 12 mm above its lower edge, a screw hole between."""
+        u = rect(4.4, y, 24, h, "#fbfbfa", 2.4, 'stroke="#59616b" stroke-width=".35" fill-opacity=".8"')
+        for cx in (8.4, 24.4):
+            u += circle(cx, y + h - 12, 3.1, "#e3e6e9", 'stroke="#59616b" stroke-width=".3"') + circle(cx, y + h - 12, 2.4, "#3b4047") + circle(cx, y + h - 12, 1, "#9aa0a7")
+        u += circle(16.4, y + h - 12, 1.5, "#fbfbfa", 'stroke="#59616b" stroke-width=".3"') + circle(16.4, y + h - 12, 0.7, "#59616b")
+        u += rect(12.4, y + h - 5.6, 8, 5.6, "#f4f4f1", 0.4, 'stroke="#59616b" stroke-width=".3"') + "".join(rect(13.6 + p * 1.6, y + h - 4, 0.8, 2.4, "#8c949e") for p in range(4))
+        for p in range(ports_top):
+            u += rect(6 + p * 7.3, y + 3.4, 6.2, 9.6, "#f4f4f1", 0.4, 'stroke="#59616b" stroke-width=".3"') + "".join(rect(7.6 + p * 7.3, y + 4.8 + q * 1.9, 3, 0.8, "#8c949e") for q in range(4))
+        return u + text(16.4, y + (5.4 if not ports_top else h - 14.6) + (0 if not ports_top else 0), label, 1.9, "#1d232b", "middle", 700)
+
+    f += unit(17, 24, "Motion unit", 0) + unit(41, 32, "", 3) + text(16.4, 58.2, "1 to 3 Hub", 1.9, "#1d232b", "middle", 700)
     f += mark(9, 46.6, 12)
     f += rect(W0 - 0.2, 46, 2.9, 14, "#ff9d1c", 0.4) + mark(7, W0 + 6.5, 53) + mark(8, 44.4 + 60, 64.3)
     # back, cover off: left and right are swapped
@@ -477,21 +492,25 @@ def case_page():
     bo = Breakout(0, 0)
     b += f'<g transform="translate({gx + bo.W} {gy + bo.H}) rotate(180)">{bo.draw()}</g>'
     ix, iy = gx + bo.W - 17 - IPEX[0], gy + bo.H - 9.2 - IPEX[1]
-    b += wire([(ix, iy), (ix, 3)], "#4a525c", 3) + circle(ix, iy, 1.2, "#d9b55b") + rect(ix - 4, -0.2, 8, 3.4, "#d9b55b", 0.4) + rect(ix - 2.6, -7.4, 5.2, 5, "#d9b55b", 0.4)
+    b += wire([(ix, iy), (ix, 54), (90.5, 54), (90.5, 27), (8, 27), (8, 3)], "#4a525c", 3) + circle(ix, iy, 1.2, "#d9b55b") + rect(4, -0.2, 8, 3.4, "#d9b55b", 0.4) + rect(5.4, -7.4, 5.2, 5, "#d9b55b", 0.4)
     b += f'<g transform="translate(25.6 {H0 - 1.4}) rotate(-90)">{group(pm11_board())}</g>'
     b += audio_base(1.2, H0 - 49)[0]
-    b += rect(107, 3, 20, 20, "#12509e", 1) + circle(117, 6.6, 2.5, "#5c4f8c") + text(117, 15, "Infrared", 2.6, "#fff", "middle", 600)
-    b += rect(97, 25, 31, 24, "#2f7d4a", 1, 'stroke="#1f5a34" stroke-width=".3"') + "".join(text(112.5, 31 + i * 3.6, w, 2.3, "#fff", "middle", 600) for i, w in enumerate(("Bay board:", "EXT, Grove ports,", "diode, divider", "and unit dock")))
+    b += rect(26, 36, 39, 28.5, "none", 4, 'stroke="#c2571a" stroke-width=".6" stroke-dasharray="2 1.2"') + mark(10, 45.5, 31.5)
+    b += rect(20, 2, 20, 20, "#12509e", 1) + circle(30, 5.6, 2.5, "#5c4f8c") + text(30, 14, "Infrared", 2.6, "#fff", "middle", 600)
+    b += rect(97, 1, 31, 48, "#2f7d4a", 1, 'stroke="#1f5a34" stroke-width=".3"') + "".join(text(112.5, 26 + i * 3.6, w, 2.3, "#fff", "middle", 600) for i, w in enumerate(("Bay board:", "EXT header at the", "top edge, Grove ports,", "diode and", "battery divider")))
+    b += rect(77.4, 1, 21.2, 9.6, "#2f7d4a", 1, 'stroke="#1f5a34" stroke-width=".3"') + rect(78.7, 1.6, 18.6, 7.4, "#17191c", 0.4) + "".join(rect(79.5 + c * PITCH, 2.6 + r * PITCH, 1.5, 1.5, "#000", 0.1, 'stroke="#d9b55b" stroke-width=".3"') for c in range(7) for r in range(2))
+    b += "".join(circle(cx, 13.5, 1.6, "#d9b55b", 'stroke="#59616b" stroke-width=".3"') + circle(cx, 13.5, 0.7, "#17191c") for cx in (60, 116)) + text(60, 18, "Cap screw", 1.7, "#ffd38a", "middle", 600) + text(116, 18.4, "Cap screw", 1.7, "#fff", "middle", 600)
+    b += rect(46, -12.6, 84, 9.6, "none", 1.5, 'stroke="#c2571a" stroke-width=".5" stroke-dasharray="2 1.2"') + text(46 + 45, -6.4, "ADV Cap seat, 84 mm wide", 2.4, "#c2571a", "middle", 700) + rect(78.7, -2.7, 18.6, 2.9, "#ff9d1c", 0.4) + mark(11, 46 + 6, -7.8)
     for n, x, w in ((4, 13.2, 8), (2, 25.6 + 18, 9), (3, 25.6 + 28.2, 11), (1, gx + 31, 24)):
         b += rect(x - w / 2, H0 - 0.2, w, 2.9, "#ff9d1c", 0.4) + mark(n, x - (2.4 if n == 2 else -2.4 if n == 3 else 0), H0 + 7)
-    b += mark(5, ix + 8, -4.5) + rect(111, -2.7, 12, 2.9, "#ff9d1c", 0.4) + mark(6, 117, -7) + rect(-2.7, 46, 2.9, 14, "#ff9d1c", 0.4) + mark(7, -6.5, 53)
+    b += mark(5, 16.5, -4.5) + rect(24, -2.7, 12, 2.9, "#ff9d1c", 0.4) + mark(6, 30, -7) + rect(-2.7, 46, 2.9, 14, "#ff9d1c", 0.4) + mark(7, -6.5, 53)
     ax, bx = 20, 172
     s = f'<g transform="translate({ax} {top}) scale({K})">{f}</g><g transform="translate({bx} {top}) scale({K})">{b}</g>'
-    s += text(ax, 28, "From the front", 2.8, weight=700) + text(bx, 28, "From the back, cover off", 2.8, weight=700)
-    left = ["1  The ESP32-S3's two USB-C sockets, for flashing. A cover is fine.", "2  Battery slide switch", "3  Charging USB-C, lower edge", "4  3.5 mm headphone jack, lower edge", "The speaker moves from LAFVIN's back to the bay, if its lead reaches."]
-    mid = ["5  Antenna socket, top edge", "6  Infrared window, top edge", "7  microSD card, on the right as you hold it", "8  RESET and GO buttons, front", "9  Expansion bay: EXT header, three Grove ports, unit dock, speaker"]
+    s += text(ax, 24.4, "From the front", 2.8, weight=700) + text(bx, 24.4, "From the back, cover off", 2.8, weight=700)
+    left = ["1  The ESP32-S3's two USB-C sockets, for flashing. A cover is fine.", "2  Battery slide switch", "3  Charging USB-C, lower edge", "4  3.5 mm headphone jack, lower edge", "10  Speaker grille, in the back cover over LAFVIN's speaker", "11  EXT header, top edge, in a seat for ADV Caps"]
+    mid = ["5  Antenna socket, top edge", "6  Infrared window, top edge", "7  microSD card, on the right as you hold it", "8  RESET and GO buttons, front", "9  Expansion bay: Grove ports and LEGO Technic pegs", ""]
     for i, (p, q) in enumerate(zip(left, mid)):
-        s += text(14, 172 + i * 4.3, p, 2.6, weight=600) + text(110, 172 + i * 4.3, q, 2.6, weight=600)
+        s += text(14, 169.4 + i * 4.1, p, 2.6, weight=600) + text(110, 169.4 + i * 4.1, q, 2.6, weight=600)
     for i, words in enumerate(("Inside 130 x 138 mm, about 135 x 143 mm outside. Depth: not set yet.", "The back cover needs a microphone pinhole.", "The printed antenna ends up boxed in. Espressif asks for 15 mm", "clear around one, so plan on the external antenna.", "The bay board sits under the bay and carries its sockets.")):
         s += text(196, 172 + i * 4.3, words, 2.6)
     out = page("Case layout", "3D printed case: ports, antenna and openings", "Charging and headphones on the lower edge. A layout plan to scale, not a printable model yet. Parts lie over the boards behind them.", s)
